@@ -1,0 +1,91 @@
+8148032	Burnout represents the rate at which this propulsion's integrity will deteriorate while overloaded, indicated as a percent chance per move to lose one point of integrity. Overloading boosts performance: speed is calculated as if there is two of this part active at once, support is increased 50%, energy costs doubled, and heat generation tripled. If moving at the normal maximum speed for the current propulsion type, each overloaded hover/flight unit further reduces final movement time by 1, to a value no better than 5. If N/A, this propulsion cannot be overloaded; in general only cooled hover and flight units support overloading. Activate an applicable propulsion a second time to overload it.
+8148736	Movement time penalty for being overweight, applied once if overweight at all. Penalty values for multiple different propulsion modules are averaged for calculation purposes. Further exceeding the mass support limit gradually continues to reduce speed depending on the amount of excess mass.
+8149048	Inactive non-airborne propulsion modify the movement time cost by this amount while airborne. However, inactive propulsion has no adverse effect on the speed of non-airborne propulsion, including core movement.
+8149280	Each flight or hover module beyond the first reduces the movement time cost by this amount, therefore increasing speed as more are attached. If not all active propulsion have the same modifier, their average value is used. Time/Move cannot normally be reduced below 20 when hovering, or 10 when flying.
+8149584	The amount of time required to move one space when unburdened and using only this type of propulsion. Where multiple active propulsion modules have different values, the average is used.
+8149792	Stability represents the ability of this power source to generate energy while overloaded without suffering any negative side-effects. Overloading doubles output and heat. If N/A, this power source cannot be overloaded; only cooled power sources support overloading. Activate an applicable power source a second time to overload it.
+8150128	Energy storage capacity of this power source. Excess energy can be stored, but requires additional utilities.
+8150240	Matter consumed each turn by this part while active.
+8150296	Energy consumed each turn by this part while active.
+8150352	Chargeable parts automatically recharge while attached, draining your energy at their charge rate for as many turns as necessary to fully recharge, but will never reduce your energy below 50% capacity.
+8150600	Temporarily disabled parts may be reactivated after the indicated duration.
+8150680	Corrupted parts increase system corruption when attached. Repair Stations are capable of cleaning part corruption.
+8150800	A rigged power source has been converted into a proximity mine set to detonate when anyone hostile to the creator moves adjacent to it. These power sources can no longer be attached or used for their normal purpose, but can be safely picked up and relocated by anyone not deemed a threat.
+8151144	Malfunctioning parts cannot be reactivated until repaired, or the malfunction is automatically resolved by leaving the part attached.
+8151280	Parts currently in the process of integrating cannot be activated until the process is complete.
+8151380	Will be thrown upon use, and must be retrieved to use again.
+8151488	Currently overloaded. For more information about overloading propulsion, see the Burnout context help below.
+8151600	Currently overloaded. For more information about overloading, see the Stability context help below.
+8151712	While in drop mode, this part will drop a contained trap once per turn.
+8151784	While in collection mode, this part will collect items to process.
+8151864	Currently exiting shielding mode, indicating the remaining number of turns until completion. For more information see the Special context help below.
+8152016	Currently exiting martial mode, indicating the remaining number of turns until completion. For more information see the Special context help below.
+8152176	Currently exiting siege mode, indicating the remaining number of turns until completion. For more information see the Siege context help below.
+8152320	Currently in shielding mode. For more information see the Special context help below.
+8152408	Currently in martial mode. For more information see the Special context help below.
+8152504	Currently in siege mode. For more information see the Siege context help below.
+8152584	Currently entering shielding mode, indicating the remaining number of turns until completion. For more information see the Special context help below.
+8152736	Currently entering martial mode, indicating the remaining number of turns until completion. For more information see the Special context help below.
+8152888	Currently entering siege mode, indicating the remaining number of turns until completion. For more information see the Siege context help below.
+8153088	Unstable weapons implode after the indicated remaining number of shots.
+8153160	Integrated parts cannot be salvaged or otherwise acquired from a robot using them.
+8153256	Fragile parts are destroyed if removed after attaching them for use. While attached, these are also marked with a colon next to their letter in the parts list, as a reminder.
+8153432	Current state of this item. This message will provide more context for special states.
+8153520	Current state of this item. This message will provide more context for special states.
+8153608	Coverage is a relative indicator of how likely this part is to be hit by a successful incoming attack compared to other attached parts. For example, a part with 100 coverage is twice as likely to be hit as another part with a value of 50. Armor, protective, and large parts tend to have higher coverage values while small subsystems provide less coverage but are therefore less likely to be damaged.
+8154008	Field strength remaining before this trap is no longer usable. Once installed and active, strength depletion is caused by both absorbing damage and attempts to move through the field.
+8154192	Battery power remaining before this item is no longer usable. Drains 1 power per turn while active.
+8154304	Integrity reflects the amount of damage a part can sustain before it is destroyed or rendered useless. Maximum integrity for a part type that cannot be repaired is preceded by a *.
+8154488	Constructs created by the Scrap Engine may be further modified, or even expanded in size given the right conditions. Any modification also somewhat repairs the construct's integrity.
+8154672	Faulty prototypes will almost always malfunction and have potentially serious side-effects when attached, and cannot be used or repaired, but may be scanned to obtain the schematic.
+8154856	Rating is a relative indicator of the item's usefulness and/or value. When comparing items, the quickest and easiest method is to go with whatever has the highest rating. However, prototypes are almost always better than common parts with a similar rating (generally implying a +1 to their listed rating).
+8155216	Propulsion modules do not indicate their mass, as the value is already factored into their movement capabilities.
+8155352	Mass of an attached item contributes to a robot's total mass and affects its movement speed. Items held in inventory do not count towards total mass for movement calculation purposes.
+8155536	Non-part items cannot be attached, but have other special uses. Larger items may occupy multiple inventory slots.
+8155680	Type of slot the part can be attached to, if applicable. Larger items may occupy multiple slots, both in the inventory and when attached.
+8155820	General classification of this item.
+8155888	Types of additional components required to fabricate this robot, if any.
+8156008	Number of turns required to complete fabrication of this robot, at each fabricator tier.
+8156144	Immune to meltdown destruction and other side effects of overheating, as well as the Meltdown critical effect.
+8156256	Immune to remote hacking by Programmers, and not accessible via RIF. Cannot be rewired while core disrupted.
+8156368	Immune to remote hacking by Programmers. Cannot be rewired while core disrupted.
+8156496	Immune to the part-severing effects of Blade Traps, Segregators, Tearclaws, Core Strippers, and Blast/Sever/Sunder critical effects.
+8156632	Immune to any core-affecting effects from critical strikes, including Destroy, Blast, Smash, and Phase.
+8156736	Immune to all critical strike effects, and the core exposure effect of Core Analyzers and piercing damage.
+8156864	Depending on their design, robots may be more or less likely to be affected by a certain type of damage. Negative resistances represent a weakness, and therefore greater damage from that source. For example, 25% resistance would decrease the damage from an incoming attack of that type by 25%, while -25% would instead increase the damage sustained by 25%.
+8157224	Remaining total amount of integrity capable of restoring during repairs. When instructed to AID an ally Mechanics enter repair mode, in which they attempt to repair (in priority order:) that ally, or Cogmind, or the closest ally in need of repairs. Repair prioritizes robot cores, broken parts, restoration of missing functionality, followed by part integrity. Field repairs on the latter are only capable of restoring a part up to 50% integrity. Repairs cannot be made while either the target is in combat or the Mechanic itself is taking fire. Mechanics are not capable of repairing Cogmind's core. For keyboard users there is a shortcut to simultaneously order all visible controllable Mechanics to AID, by pressing 'r' once in order mode.
+8157968	Salvage potential represents the amount of matter that could be retrieved from the robot, assuming it can be disabled without excessive collateral damage.
+8158144	Exposure represents the chance that a successful attack will hit the core.
+8158232	Current temperature. At the danger threshold and above, this robot is susceptible to meltdowns from additional thermal damage.
+8158360	Remaining core integrity. A robot is destroyed once its core integrity reaches zero.
+8158448	Indicates the current propulsion type, and speed as a percentage of "average" speed (100%). In tactical HUD mode, an additional value represents the actual time cost to move one space (thus higher values are slower).
+8158704	Permanently broken robots may not be hacked, rewired, or otherwise manually reactivated.
+8158840	This drone is temporarily inoperable without an active applicable drone bay connection.
+8158928	Unpowered robots may not be hacked, rewired, or otherwise manually reactivated.
+8159008	Currently offline, but most disabled robots are susceptible to rewiring via moving into them with or without a Datajack.
+8159176	Currently offline, but most disabled robots are susceptible to rewiring via moving into them with or without a Datajack.
+8159336	Robots in a dormant state may be woken by distress calls, an ally's alert, or hostiles remaining in line of sight. Robots may not be hacked or rewired while dormant.
+8159504	This robot's relation with you. If inactive for some reason, this message will provide more context.
+8159608	Rating summarizes the robot's overall effectiveness in combat situations, thus highly-rated robots are far more dangerous.
+8159752	Robot size category determines their likeliness of being struck by both targeted and stray shots, as well as their chance to suffer knockback. Smaller robots do not necessarily occupy their entire position, see the manual under Combat > Targeting for more about how this affects lines of fire.
+8160048	Momentum-based modifier for melee damage. Value will fluctuate since it is always updated based on current momentum.
+8160168	Percent damage modifier for ballistic weapon attacks, applied to minimum damage though may allow some weapons to exceed their maximum damage.
+8160312	Density of terrain scanning, where higher-density scans are capable of analyzing terrain much more quickly. Only useful when provided with input from a terrain scanner.
+8160528	Level of additional detail that can be determined about robots outside your field of vision. Only useful when provided with input from a robot scanner.
+8160680	Range at which robots can be detected through opaque materials via a variety of sensors.
+8160808	Heat generated by active propulsion units per move. The speed-adjusted per-turn value is shown in parenthesis. When slow, total heat generation is lower when averaged over multiple turns; when fast, it's higher due to multiple moves per turn.
+8161064	Heat generated each turn by active parts. Here it is graphed relative to heat dissipation. Generating more heat than dissipated causes a buildup that can eventually have negative side effects.
+8161304	Heat dissipated each turn by the core and all active cooling systems. Here it is graphed relative to heat generation.
+8161424	Matter consumed each turn by parts that require matter to remain active, here graphed relative to current stores.
+8161560	Energy drained by active propulsion units per move. The speed-adjusted per-turn value is shown in parenthesis. When slow, total movement costs are lower when averaged over multiple turns; when fast, they're higher due to multiple moves per turn.
+8161808	Energy consumed each turn by parts that require energy to remain active. Here it is graphed relative to supply.
+8161920	Energy supplied each turn by the core and all active power sources, required for moving, firing, and sustaining the operation of some utility systems. Here it is graphed relative to upkeep.
+8162112	Robot variants for which currently have a Complex 0b10 record, conferring +5% to hit and +10% damage against it, a -5% to its accuracy when under fire from one.
+8162312	Acquired component studies, where each gains a permanent usage bonus depending on the type of part.
+8162412	The database indexes all currently recognized items.
+8162504	Inventory content vs. capacity. Items held in inventory do not count towards total mass, so always carry as many spare parts as possible.
+8162656	Exposure represents the chance that a successful incoming attack will hit the core. Attach more high-coverage parts to reduce this value and protect the core from damage.
+8162840	Speed is represented as a percentage of "average" speed (100%). In tactical HUD mode, the actual time cost to move one space is shown in parenthesis (thus higher values are slower).
+8163024	Mass is shown as the total of all attached parts vs. what the currently active propulsion modules can support. Being overweight slows movement by a propulsion-specific amount for each degree that total mass exceeds the ideal limit. Overweight flight propulsion loses its dodge bonus and ability to move over non-allied bots, and all forms of propulsion always trigger traps while overweight.
+8163416	Rating totals the effectiveness of all attached parts, and is graphed relative to your peak state.
+8163532	A_CCommand_Button_Deactivate
