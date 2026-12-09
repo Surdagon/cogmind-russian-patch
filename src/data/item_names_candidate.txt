@@ -1,0 +1,770 @@
+0b10 Backdoor Data
+A2 Data Core
+A7 Data Core
+MAIN.C Data Core
+Architect Data Core
+Scrap
+Ion Engine
+Lgt. Ion Engine
+Rnf. Ion Engine
+Hvy. Ion Engine
+Lgt. Deuterium Engine
+Lgt. Nuclear Core
+Imp. Deuterium Engine
+Rnf. Deuterium Engine
+Hyb. Deuterium Engine
+Hvy. Deuterium Engine
+Enh. Nuclear Core
+Mic. Nuclear Core
+Mak. Power Source
+Lgt. Angular Momentum Engine
+F-cell Engine
+Hyb. Fission Core
+Neutrino Core
+Lgt. Neutrino Core
+Rnf. Fission Core
+Antimatter Reactor
+Lgt. Antimatter Reactor
+Hyb. Antimatter Reactor
+Backup Power VII
+Imp. Fusion Compressor
+Mic. Neutrino Core
+Particle Reactor
+Lgt. Particle Reactor
+Mic. Antimatter Reactor
+Com. Particle Reactor
+Cld. Antimatter Reactor
+Graviton Reactor
+Asb. Flux Generator
+Sfc. Borg Power
+Quantum Reactor
+Rnf. Quantum Reactor
+Imp. Quantum Reactor
+Exp. Antimatter Reactor
+Hyb. Graviton Reactor
+Zero-point Reactor
+Vortex Chain Reactor
+Matter Drive
+Lgt. Treads
+Arm. Treads
+Ovr. Treads
+Med. Treads
+Spk. Medium Treads
+Hvy. Treads
+Tri-treads
+Adv. Medium Treads
+Arm. Heavy Treads
+Adv. Heavy Treads
+Centrium Heavy Treads
+Biometal Heavy Treads
+Enh. Armored Heavy Treads
+Exp. Biometal Medium Treads
+Exp. Heavy Siege Treads
+Aluminum Leg
+Carbon-fiber Leg
+Titanium Leg
+VSS Leg
+Mak. Leg
+Arm. Leg
+Multireflex Exoskeleton
+Zio. Composite Leg I
+Med. Armored Exoskeleton
+Enh. Flexi-carbon Leg
+Enh. Armored Leg
+Adv. VSS Leg
+Shield Leg
+Ovr. Armored Exoskeleton
+Exp. Flexi-carbon Leg
+Cargo Legs
+Hvy. Armored Exoskeleton
+Tripod Weapons Platform
+Potential Leg
+Exp. Armored Exoskeleton
+Myomer Exoskeleton
+Propulsion Construct
+Wheel
+Com. Wheel
+Sub. Monowheel
+Arm. Huge Wheel
+Ovr. Huge Scrapsphere
+Centrium Wheel
+Hover Unit
+Airjet
+Gravmag System
+Asb. Hover System
+Cld. Airjet
+Imp. Gravmag System
+Cld. Aerolev Unit
+Cmb. Airjet
+Gravmag Array
+Mak. Hover Unit
+Zio. Glidesys I
+Gyrokinetic Inverter
+Linear Gravjet
+Cld. Gravmag System
+Imp. Antigrav System
+Imp. Gyrokinetic Inverter
+Imp. Linear Gravjet
+Cmb. Antigrav System
+Antigrav Array
+Hoverbase
+Cmb. Linear Gravjet
+Cep. Combat Aerolev Unit
+Cep. Gyrokinetic System
+Imp. Flight Unit
+Cesium-ion Thruster
+Surge Thruster
+Cld. VTOL Module
+Nuclear Pulse Thruster
+Imp. Surge Thruster
+Cld. Cesium-ion Thruster
+Field Propulsion Drive
+Nuclear Pulse Array
+Mak. Microthruster
+Adv. Surge Thruster
+Diametric Drive
+T-thruster
+Etherial Propulsion
+Q-thruster
+Cld. Impulse Thruster
+Impulse Thruster Array
+Imp. Q-thruster
+Exp. Surge Thruster
+Scrap Engine
+Arm. Scrap Engine
+0bPrime Scrap Suit
+Imp. Thermal Generator
+Adv. Thermal Generator
+Exp. Cryofiber Web
+Adv. Heat Sink
+Exp. Heat Sink
+Cep. Phasing Heat Sink
+Cooling System
+Adv. Cooling System
+Exp. Cooling System
+Coolant Network
+Cep. Turbovents
+Coolant Injector
+Imp. Coolant Injector
+Adv. Coolant Injector
+Exp. Coolant Injector
+Cep. Thermoelectric Network
+Sml. Storage Unit
+Lrg. Storage Unit
+Huge Storage Unit
+Lgt. Humpback
+Humpback
+Cep. Antigrav Storage Unit
+Lrg. Battery
+Hcp. Battery
+Energy Well
+Adv. Energy Well
+Exp. Energy Well
+Superbattery
+Sml. Matter Pod
+Matter Compressor
+Imp. Matter Compressor
+Weight Redist. System
+Gravity Neutralizer
+Adv. Gravity Neutralizer
+Quantum Shading Machine
+Adv. Quantum Shading Machine
+Cep. Dimensional Manipulator
+Sfc. Impeller
+Rocket Booster
+Asb. Metafiber Network
+Structural Scanner
+Deep Structural Scanner
+Imp. Trap Scanner
+Mak. Trap Scanner
+Adv. Trap Scanner
+Machine Analyzer
+Triangulator
+Sub. Optics
+Adv. Visual Processing Unit
+Sfc. Sightfinder
+Imp. Sensor Array
+Lrn. Sensor Array
+Imp. Signal Interpreter
+Adv. Signal Interpreter
+Exp. Signal Interpreter
+Exp. Active Sensor Suite
+IFF Parser
+Lrn. IFF Parser
+Zeronet Interface
+Terrain Scanner
+Imp. Terrain Scanner
+Adv. Terrain Scanner
+Lrn. Terrain Scanner
+Terrain Scan Processor
+Adv. Terrain Scan Processor
+Surveybot 17 Chip
+Surveybot 24 Chip
+Seismic Detector
+Transport Network Coupler
+0b10 Decoder Chip [Looter]
+0b10 Decoder Chip [Scout]
+0b10 Decoder Chip [Skirmisher]
+0b10 Alert Chip
+Salvage Targeting Computer
+Imp. Salvage Targeting Computer
+Asb. Combat Suite
+Targeting Computer
+Adv. Targeting Computer
+Exp. Targeting Computer
+Sfc. Target Tracker
+Cep. Countertargeting System
+Cep. Networked Targeting System
+Melee Analysis Suite
+Exp. Melee Analysis Suite
+Cep. Melee Reflex Suite
+Cep. Projectile Intercept Suite
+Launcher Guidance Computer
+Adv. Launcher Guidance Computer
+Weapon Mount
+Cep. Weapon Articulator
+Imp. Target Analyzer
+Adv. Target Analyzer
+Core Analyzer
+Cep. Core Analysis Suite
+Armor Integrity Analyzer
+Recoil Stabilizer
+Adv. Recoil Stabilizer
+Cep. Recoil Nullifier
+Matter Filter
+Prc. Matter Filter
+Prc. Energy Filter
+Particle Charger
+Imp. Kinecellerator
+Adv. Kinecellerator
+Exp. Kinecellerator
+Heavy Servo Lattice
+Quantum Capacitor
+Mni. Quantum Capacitor
+Weapon Cycler
+Imp. Weapon Cycler
+Adv. Weapon Cycler
+Microactuators
+Imp. Actuator Array
+Adv. Actuator Array
+Exp. Force Booster
+Transmission Jammer
+Mak. Transmission Jammer
+Adv. Transmission Jammer
+Exp. Transmission Jammer
+Jamming Amplifier
+Mak. ECM Suite
+Reaction Control System
+Phase Shifter
+Imp. Phase Shifter
+Exp. Phase Shifter
+Sfc. Targeting Obfuscator
+Cloaking Device
+Mak. Cloaking Device
+Adv. Cloaking Device
+Exp. Cloaking Device
+Cloak of Protection
+ID Mask
+Mak. Core Shielding
+Exp. Core Shielding
+Power Shielding
+Mak. Power Shielding
+Propulsion Shielding
+Imp. Propulsion Shielding
+Imp. Utility Shielding
+Mak. Utility Shielding
+Weapon Shielding
+Imp. Weapon Shielding
+Backup Plating I
+Backup Plating III
+Backup Plating VII
+Zio. Light Carapace
+Hrd. Light Armor Plating
+Hrd. Heavy Armor Plating
+Imp. Light Armor Plating
+Imp. Medium Armor Plating
+Mak. Medium Armor Plating
+Mak. Heavy Armor Plating
+Lyr. Heavy Armor Plating
+Reactive Plating
+Hvy. Reactive Plating
+Superdense Plating
+Reflective Plating
+8R-AWN's Armor/TH
+Med. Insulated Plating
+Hvy. Insulated Plating
+Damper Plating
+Asb. Alloy Armor
+Sfc. Absorption Layer
+Active Cooling Armor
+Scrap Shield
+Shield of Reprisal
+Adv. Powered Armor
+1C-UTU's Buckler
+DW-4LL's Blast Wall
+Lgt. Regenerative Plating
+Wyrmplate
+Greater Wyrmplate
+Wyrmscale
+Cep. RG22 Armor
+Phase Armor
+Vmp. Brace Plating
+Graphene Brace
+Plateshifter
+Thermal Shield
+Imp. Thermal Shield
+Adv. Thermal Shield
+Exp. Thermal Shield
+Imp. Thermal Defense Suite
+Adv. Thermal Defense Suite
+Imp. Shock Absorption System
+Exp. EM Shield
+ME-RLN's Chromatic Screen
+Hardlight Generator
+Cep. Hardlight Director
+Shield Generator
+Imp. Shield Generator
+Adv. Shield Generator
+Exp. Shield Generator
+7V-RTL's Ultimate Field
+Vortex Field Projector
+Remote Shield
+QV-33N's Drone Shield
+AEGIS Remote Shield
+Phase Redirector
+Energy Deflector
+Imp. Point Defense System
+Adv. Point Defense System
+Cep. Antimissile System
+Mak. Hacking Suite
+Imp. Hacking Suite
+Adv. Hacking Suite
+Exp. Hacking Suite
+Quantum Router
+Authchip [R/NC]
+Authchip [R/Combat]
+Authchip [Device]
+Relay Coupler [NC]
+Relay Coupler [C]
+Relay Coupler [Swarmer]
+Relay Coupler [Duelist]
+Relay Coupler [Specialist]
+Relay Coupler [Hunter]
+Relay Coupler [Behemoth]
+Relay Coupler [Proto]
+Skeleton Box
+01-MTF's Autohacker
+Sfc. Door Spiker
+Imp. Component Analysis Suite
+Adv. Component Analysis Suite
+Dynamic Insulation System
+Corruption Screen
+Imp. Corruption Screen
+Imp. System Restoration Module
+System Purifier
+Exp. System Purifier
+Cep. Matter Streamer
+Exp. Trap Extractor
+Trap Reconfigurator
+Adv. Field Recycling Unit
+Sfc. Materializer
+Drone Bay
+Adv. Drone Bay
+Decoy Drone Bay
+Splice Drone Bay
+Stealth Drone Bay
+Supersonic Drone Bay
+Hacking Drone Bay
+Minesniffer Drone Bay
+Wardrone Bay
+Bomb Factory No. 2
+QV-33N's Launch Deck
+GL-D0S's Turretformer
+Heart of Steel
+GOLEM Unit
+Sfc. Transmogrifier
+PSU Rigger
+Sfc. Autominer
+Amulet of Y3-NDR
+X0-1V1's Piety Tracker
+Procsplitter
+Dimensional Node Initializer
+Transdimensional Reconstructor
+Hpw. Transdimensional Reconstructor
+Supercharged TR
+Integrated Dissipator
+Supercharged Integrated Dissipator
+Supercharged Integrated Reactor
+Integrated Mediator
+Core Membrane
+Navigation Efficiency Matrix
+Personal Teleporter v0.10
+Telecube
+Supercharged Navigation Harness
+Spacefold Activator
+Microwarp Drive
+LRC Armor
+LRC Storage
+LRC Matter Compressor
+LRC Inertial Stabilizer
+EM Pulse Gun
+Hvy. EM Pulse Gun
+EM Shotgun
+Imp. EM Shotgun
+Hvy. EM Shotgun
+Lightning Gun
+Prc. Shock Rifle
+Tesla Rifle
+Imp. Arc Projector
+Hvy. Tesla Rifle
+Hyp. EM Gauss Rifle
+HV-EM Slug
+Imp. Arc Thrower
+01-MTF's Shockpuncher
+Gamma Rifle
+Tachyon Dispersion Ray
+Immobilizer
+Electrostorm Shotgun
+Enh. Gamma Rifle
+Sml. Laser
+Beam Rifle
+Particle Gun
+Imp. Medium Laser
+Ovr. Pulse Rifle
+Backup Laser III
+Prc. Beam Rifle
+Adv. Beam Rifle
+Hvy. Laser
+Gatling Laser
+Cld. Pulse Rifle
+Hpw. Field Laser
+Mak. Laser
+Beamcaster
+Force Rifle
+Storm Laser
+Sfc. Borg Laser
+Variable Charge Gun
+Hvy. Beamcaster
+Enh. Force Rifle
+Hvy. Gatling Laser
+Phase Gun
+Backup Laser VII
+Plasma Storm
+Adv. Plasma Rifle
+Hvy. Wave Gun
+Cld. Phase Gun
+Zio. Laser-M
+Quantum Rifle
+Vortex Rail
+Vortex
+Zio. Phaser-M
+Enh. Quantum Rifle
+Hvy. Quantum Rifle
+Zio. Phaser-H
+Modified Sigix Sheargun
+Quantum Shear
+EM Pulse Cannon
+Lrn. Proton Cannon
+Disruptor Cannon
+HERF Cannon
+Hvy. Disruptor Cannon
+Cld. Proton Cannon
+Proton Burst Cannon
+NK-0LA's Tesla Doomcannon
+Hpw. Disruptor Cannon
+Beam Cannon
+Particle Cannon
+Adv. Beam Cannon
+Hvy. Particle Cannon
+Ion Cannon
+Plasma Cannon
+Cld. Particle Cannon
+Phase Cannon
+Hvy. Plasma Cannon
+Cld. Plasma Cannon
+Com. Ion Cannon
+Ion Burst Cannon
+Adv. Plasma Cannon
+Hvy. Phase Cannon
+Neutron Cannon
+Hvy. Neutron Cannon
+Lrn. Phase Cannon
+Cld. Phase Cannon
+Vortex Cannon
+Gui. Plasma Cannon
+Ovr. Nova Cannon
+Exp. Thermic Cannon
+Asb. Focal Cannon
+Firepult
+YOLO Cannon
+Core Cannon
+Beam
+Sigix Shearcannon
+Quantum Shear
+Drained L-Cannon
+Beam
+L-Cannon
+Beam
+Lgt. Assault Rifle
+Bolt Gun
+Bolt
+Hvy. Assault Rifle
+Autogun
+Shotgun
+Battle Rifle
+Asb. Heavy Rifle
+Minigun
+Hpw. Shotgun
+Asb. Shotgun
+Enh. Autogun
+Asb. Gauss Rifle
+Slug
+Mak. Shrapnel Gun
+Imp. Heavy Machine Gun
+Com. Gauss Rifle
+Slug
+XL Autogun Subcomponent
+Hyp. Coil Gun
+HV Slug
+Com. Coil Gun
+Slug
+Adv. KE Penetrator
+Slug
+Hyp. Railgun
+HV Slug
+Kinetic Shotgun
+6S-H0T's Six Shooter
+8R-AWN's Boregun
+HV Slug
+Multirail
+Slug
+Hyp. Multirail
+HV Slug
+Cep. XC Strikerail
+Slug
+5H-AD0's Sniper Rifle
+HV Slug
+Lgt. Cannon
+Imp. Light Cannon
+Battle Cannon
+Assault Cannon
+Hvy. Assault Cannon
+Slug
+Flak Cannon
+Adv. Assault Cannon
+Gauss Cannon
+Slug
+Mni. Assault Cannon
+Bore Cannon
+HV Slug
+Antimatter Cannon
+Siege Cannon
+Siege Slug
+Hvy. Mass Driver
+Slug
+Ovr. Bore Cannon
+HV Slug
+DAS Cannon
+Sfc. Borg Chaincannon
+Com. Mass Driver
+Slug
+Hvy. Hardcell Cannon
+Enh. Hardcell Cannon
+Graviton Cannon
+Blast Cannon
+Blast Slug
+AWS/Autocannon
+Perforator
+HV Slug
+Cep. Miniperforator
+HV Slug
+Omega Cannon
+PL-3XN's Obliterator
+Obliteration Disc
+Shock Bomb Launcher
+Shock Bomb
+Adv. EMP Blaster
+EMP Device
+Proton Missile Launcher
+Proton Missile
+Imp. Proton Missile Launcher
+Proton Missile
+Gui. EMP Blaster
+Gui. EMP Device
+Hvy. Shock Bomb Launcher
+Hvy. Shock Bomb
+Tesla Bomb Launcher
+Tesla Bomb
+Hvy. Proton Missile Launcher
+Hvy. Proton Missile
+Com. Tesla Bomb Launcher
+Tesla Bomb
+Enh. Gamma Bomb Array
+Gamma Bomb
+Gamma Driveblaster
+Gamma Drivebomb
+Cep. EMP Blanket Launcher
+EMP Device
+Rocket Launcher
+Rocket
+Mni. Grenade Launcher
+Grenade
+Concussive RPG
+RPG
+YI-UF0's Doublenader
+Grenade
+Hvy. Missile Launcher
+Hvy. Missile
+Gui. Missile Launcher
+Gui. Missile
+Prc. Grenade Launcher
+Grenade
+Lrn. Missile Launcher
+Lrn. Missile
+Imp. Concussive RPG
+RPG
+Prc. Rocket Launcher
+Rocket
+Scatter Rocket Array
+Rocket
+Smartbomb Launcher
+Smartbomb
+Mni. Smartbomb Launcher
+Smartbomb
+Thermoblaster
+Adv. Concussive RPG
+RPG
+Zip Rocket
+Zip Rocket
+Neutron Missile Launcher
+Neutron Missile
+Tactical Quantum Warhead
+Quantum Warhead
+Chain Missile Launcher
+Chain Missile
+Sfc. Borg Pulsar Launcher
+PCU
+Cep. Rapid Grenade Launcher
+Grenade
+Point Singularity Launcher
+Singularity Device
+Cep. Concussive Dispersal Blaster
+RPG
+Cep. Arcsight Missile Launcher
+Arcsight Missile
+Cep. Tiamat Rocket Array
+Tiamat Rocket
+Z-bomb Delivery System
+Z-bomb
+Cep. Smart ZDS
+Z-bomb
+Sigix Terminator
+Sigix Terminator
+Detonator
+Dirty Datajack
+Splice Injector
+Chaos Jack
+Master Link
+Imp. Datajack
+Adv. Datajack
+Imp. Remote Datajack
+Remote Datajack
+ME-RLN's Wand
+Remote Datajack
+System Spiker
+Spike Orb
+Mak. Laser Shovel
+Beam
+Imp. Plasma Cutter
+Exp. Plasma Cutter
+Flamer
+Asb. P-torch
+RU-N14's Throwing Claymores
+Throwing Claymore
+RU-N14's Throwing Claymores v3
+Throwing Claymore
+AD-0RF's Magmablaster
+IN-MT5's Pitchfork "Insurrection"
+Junk Cannon
+Stasis Beam
+Molecular Deconstructor
+Weapon Construct 1
+Slug
+Weapon Construct 2
+Slug
+Weapon Construct 3
+Slug
+Weapon Construct 4
+Slug
+Mace
+Flail
+Maul
+Hvy. Mace
+Great Maul
+Powered Hammer
+Mak. Hammer
+Power Maul
+Asb. P-maul
+Impact Mace
+Thunder Hammer
+Compactor
+Etherial Claws
+Katana
+Asb. Blade
+Scythe
+Axe
+Chainsword
+Ripper
+Mak. Axe
+Great Axe
+Greatsword
+Power Sword
+Segregator
+Tearclaws
+Scimitar of Distortion
+Companion Sword
+Etherial Claws
+Plasma Sword
+Mni. Tearclaws
+Vibroblade
+Molecular Scythe
+Centrium Greatsword
+Master Tearclaws
+Sfc. Borg Blade
+Etherial Claws
+Nanosword
+Centrium Claws
+1C-UTU's Sword "Lootmaker"
+Exp. Terror Saw
+V4-D3R's Sabre
+Cep. Deflector Sword
+Sigix Broadsword
+Spear
+Mak. Spear
+Lance
+Enh. Force Lance
+Exp. Jetlance
+Segregator Trap
+Explosive Trap
+Heavy Explosive Trap
+Tiamat Bomb Trap
+Fusion Bomb Trap
+Armageddon Trap
+EMP Trap
+Tesla Bomb Trap
+Gamma Bomb Trap
+Vortex Trap
+Shock Trap
+EM Surge Trap
+Heat Bomb Trap
+Stasis Trap
+Scrap Shield Fragment
+SUBCON Basin
+DRS Beacon
+Sapper Charge
+Deploy-a-Sentry
+Lrg. Botcube
+6S-H0T's SS Cartridge
+Portable AFG
+UFD Drillbomb
+Meganuke

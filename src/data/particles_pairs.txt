@@ -1,0 +1,1662 @@
+214729	4	YOLO
+297003	3	WMD
+313959	6	SUBSUB
+369420	3	CQB
+2656506	16	A_CMachine_ZHack
+2656546	16	A_CMachine_ZHack
+2656586	22	A_CMachine_ZHack_Inter
+2656638	22	A_CMachine_ZHack_Inter
+2715465	23	CMachine_Z_Interior_Bkg
+2715519	23	CMachine_Z_Interior_Bkg
+2715573	23	CMachine_Z_Interior_Fgd
+2715627	23	CMachine_Z_Interior_Fgd
+2716985	17	CMap_Anim_Ent_IFF
+2717048	22	CMap_Anim_Ent_IFF_Edge
+2717126	20	CMap_Anim_Ent_IFF_MC
+2717198	21	CMap_Anim_Ent_IFF_NMC
+2781766	17	TorUI_Planet_Targ
+2781808	17	TorUI_Planet_Targ
+2781850	19	TorUI_Planet_Targ_E
+2781896	19	TorUI_Planet_Targ_E
+4992924	15	Concrete Rubble
+4993192	12	Metal Rubble
+4993454	20	Unfinished Machinery
+5023774	14	Core Extractor
+5024248	10	Pulverizer
+5024774	11	Laser Drill
+5025242	15	Plasma Injector
+5025722	22	Seismic Survey Station
+5026212	11	Matter Pump
+5026680	15	Pressure Siphon
+5027216	15	Nuclear Reactor
+5027696	16	Neutrino Reactor
+5028178	16	Fusion Modulator
+5028656	17	Quantum Generator
+5029376	19	Dark Matter Chamber
+5030100	19	Hypermatter Reactor
+5030944	17	Compression Vault
+5031428	17	Component Storage
+5032024	13	Holding Depot
+5032720	15	Packing Station
+5033496	13	Arsenal Racks
+5034204	20	Extraspacial Lockers
+5034870	13	Energy Cycler
+5035486	19	Transport Mainframe
+5036110	14	Transfer Shaft
+5036584	16	Hadron Collector
+5037122	20	Electrolysis Chamber
+5037608	15	Processing Tank
+5038234	17	Atomic Centrifuge
+5038714	20	Purification Channel
+5039560	19	Integration Channel
+5040404	18	Material Processor
+5041206	18	Material Compactor
+5042008	13	Matter Filter
+5043000	23	Manufacturing Mainframe
+5043632	21	Construction Platform
+5044500	12	Assembly Bed
+5045270	14	Megafabricator
+5046644	23	Subcomponent Replicator
+5047256	13	Power Conduit
+5047746	18	Research Mainframe
+5048368	22	Antiparticle Reservoir
+5049002	16	Reaction Chamber
+5049480	14	Vacuum Chamber
+5049958	19	Subatomic Condenser
+5050442	10	Catalytron
+5050908	15	Meson Extractor
+5051384	19	Antimatter Diverter
+5051872	17	Field Manipulator
+5052492	20	Particle Synthesizer
+5053098	17	Quantum Separator
+5053818	16	Wave Intensifier
+5054536	20	Proton Scatter Basin
+5055482	15	Ion Accelerator
+5056082	22	Magnetic Photon System
+5057092	13	Hypercollider
+5058104	19	Graviton Restrictor
+5058708	19	Potential Refractor
+5059372	19	Prototyping Station
+5060076	19	Engineering Station
+5060780	17	Biostasis Chamber
+5061260	19	Organic Neutralizer
+5061744	18	Containment Shield
+5062446	17	Testing Mainframe
+5063066	22	Sonic Impulse Analyzer
+5063736	12	Field Warper
+5064206	14	Gravity Sphere
+5064680	19	Quantum Transformer
+5065404	9	Focalizer
+5065868	17	Phase Constrictor
+5066468	17	Resonance Scanner
+5067068	11	Tau Charger
+5067660	24	Harmonic Fracturing Unit
+5068274	21	Antiparticle Suffusor
+5068906	22	Thermocompressor Array
+5069760	16	Cryocooling Duct
+5070418	16	Forge Negotiator
+5071036	19	Protoware Simulator
+5071660	21	Concept Prefabricator
+5072448	17	Positron Recycler
+5073068	22	Pattern Transfigurator
+5073558	18	Metamorphosis Tank
+5074040	16	Yield Oscillator
+5074658	13	Build Unifier
+5075370	11	Frame Tuner
+5076138	14	Microcatalyzer
+5076492	16	Artifact Storage
+5077090	21	Cryopreservation Unit
+5077578	12	Biostim Tank
+5078048	14	Quarantine Pod
+5078522	15	Aeration Cycler
+5078998	19	Deconstruction Unit
+5079782	10	Anatomizer
+5080388	13	Cloning Tubes
+5080980	14	Cell Assembler
+5081694	22	Molecular Binding Bank
+5082484	16	Anti-Ion Cluster
+5082966	15	Deuterium Array
+5083566	9	Mainframe
+5084170	7	Storage
+5084746	20	Retrofitting Station
+5085412	13	Signal Jammer
+5085884	15	Cloak Generator
+5086500	17	Decryption Engine
+5087120	16	Backup Mainframe
+5087738	12	Archive Unit
+5088348	12	Control Node
+5088698	20	Operations Mainframe
+5089324	14	Quantum Router
+5089938	17	Hyperwave Decoder
+5090738	23	Sealed Freight Elevator
+5091650	19	Radio-Gravity Array
+5093234	20	Anti-Orbital Battery
+5094180	20	Spectral Interrupter
+5095210	22	Wave Collapse Detector
+5095844	13	Signal Shield
+5097116	19	Longscan Aggregator
+5098140	10	Blade Trap
+5098398	15	Segregator Trap
+5098666	14	Explosive Trap
+5098936	20	Heavy Explosive Trap
+5099218	16	Tiamat Bomb Trap
+5099492	16	Fusion Bomb Trap
+5099766	13	Hellfire Trap
+5100034	15	Armageddon Trap
+5100306	15	Dirty Bomb Trap
+5100578	8	EMP Trap
+5100836	16	Proton Bomb Trap
+5101110	15	Tesla Bomb Trap
+5101382	15	Gamma Bomb Trap
+5101654	13	Shrapnel Trap
+5101922	11	Vortex Trap
+5102186	13	Piercing Trap
+5102450	10	Shock Trap
+5102708	13	EM Surge Trap
+5102972	9	Fire Trap
+5103228	14	Heat Bomb Trap
+5103498	11	Stasis Trap
+5103758	10	Alarm Trap
+5104016	11	Ambush Trap
+5104276	10	Chute Trap
+5104534	16	Collapsed Tunnel
+5104804	12	EVENT_MARKER
+5105066	13	Door Terminal
+5105378	10	DSF Access
+5105684	7	TF Node
+5105984	19	Broken Shaft Lining
+5106854	19	D.C.S.S. Altar Unit
+5108350	16	Main Access Lift
+5108624	22	ACC_Shell_Open_Trigger
+5109759	12	Scraplab SEP
+5110069	19	Scrap Engine Manual
+5110393	8	Supplies
+5110662	10	C-Scrubber
+5110940	11	UFD Members
+5111248	12	UFD Registry
+5111530	12	UFD Projects
+5111860	20	0bPrime Members Only
+5112186	13	UFD Mainframe
+5112470	11	UFD HQ Gate
+5112746	17	Triangle Research
+5113362	12	UFD Synopsis
+5113672	13	Book of Scrap
+5113984	23	Soloparser's Compendium
+5114316	15	General History
+5114632	17	Subcaves Research
+5114952	13	Sights of 0b1
+5115264	17	Notable Derelicts
+5115584	17	Western Derelicts
+5115904	10	Miscellany
+5116486	14	Comm Apparatus
+5116771	15	Model Spaceship
+5117616	17	Lifeworm Database
+5117936	23	Replica Nuclear Reactor
+5118239	17	CP Mission Status
+5118567	18	Latest Submissions
+5118889	5	Demos
+5119185	24	SCR_Laser_Shovel_Trigger
+5119476	17	Operating Theater
+5119767	22	SG-Prototypes Database
+5120097	6	0bJail
+5120363	13	IN-MT5's Safe
+5120651	13	0b10 Analyses
+5120963	12	JC Pilot Fab
+5121244	14	Cannon Storage
+5121526	19	SS Performance Data
+5121850	17	Super Scrap Suits
+5122138	23	Modified UFD Components
+5122470	15	Botcube Storage
+5122754	12	Sword Access
+5124209	17	Garrison Terminal
+5125106	8	SHOP.Sys
+5125696	18	Assembled Analyzer
+5125986	10	Components
+5126271	22	Testing Chamber Shield
+5126568	17	Testing Apparatus
+5126855	12	EX-Generator
+5127137	17	BIN's Workstation
+5127425	17	DEC's Workstation
+5127713	17	HEX's Workstation
+5128001	14	BIN's Terminal
+5128315	14	DEC's Terminal
+5128629	14	HEX's Terminal
+5129225	15	EX-Vault Access
+5129541	22	EX-Prototypes Database
+5129871	16	EX-Message Board
+5131634	15	Testing Chamber
+5131918	23	4L-MR0's Prototype Logs
+5132528	10	Clippyterm
+5132834	24	Triangle-emblazoned Door
+5133136	18	UFD SUBCON Station
+5133458	23	Subatomizer Accumulator
+5133766	21	SUBCON Basin Controls
+5134094	7	WAR.Sys
+5134394	20	Prototyping Terminal
+5135009	16	Outpost Terminal
+5136767	7	Private
+5137339	10	Survivor 1
+5137645	17	W-Fans Enter Here
+5139399	17	Matter Repository
+5139691	15	Twisting Tunnel
+5140245	16	ORACLE Interface
+5140855	21	ZHI_Door_Open_Trigger
+5141420	17	Zhirov's Terminal
+5141740	16	Quantum Analyzer
+5142058	20	Zhirov's Workstation
+5142650	19	Vortex Lab Terminal
+5142974	20	Hacking Lab Terminal
+5143300	18	Relay Lab Terminal
+5143622	19	Fabnet Lab Terminal
+5143946	19	Intel Room Terminal
+5145348	23	Deep Containment System
+5147386	13	Zion Terminal
+5147979	18	Conduit Teleporter
+5149127	7	Z-Power
+5151154	22	EXT_Rescue_Wall_Marker
+5151742	14	Cetus Terminal
+5152056	28	Cetus Manufacturing Controls
+5152687	5	Doors
+5152952	3	Bed
+5153213	7	Lockers
+5153482	5	Table
+5153747	11	Lab Station
+5154024	18	Research Interface
+5154314	15	Cetus Mainframe
+5154602	26	Cetus Manufacturing Module
+5154912	16	Archive Terminal
+5155230	11	Archive Hub
+5156965	21	Derelict Superweapon?
+5157584	8	NO ENTRY
+5158171	21	Active System Cloaker
+5158499	10	A0 Command
+5158801	10	hN 3sDk7Qc
+5159103	15	A0 Storage 04-B
+5159415	15	UC xVqbSdU M7q4
+5159727	18	Suspension Chamber
+5160017	16	LAB_Scan_Trigger
+5160287	13	Blast Barrier
+5161145	16	Regeneration Lab
+5162342	9	Sigix Lab
+5162646	25	Sigix Quarantine Controls
+5162982	24	Sigix Quarantine Chamber
+5163284	17	Teleportation Lab
+5163604	11	Autopsy Lab
+5163912	17	Research Terminal
+5164521	21	L2 Monitoring Station
+5164818	21	Power Cell Monitoring
+5165146	9	Thrusters
+5165707	10	Wing Frame
+5165980	15	FTL Facilitator
+5166263	12	Core Housing
+5166540	4	Hull
+5166801	13	Armor Plating
+5167080	10	Navigation
+5167353	21	Construction Supplies
+5167648	13	L2 Fabricator
+5167947	20	Exoskeleton Controls
+5168285	12	Forge Plexus
+5168582	11	Forge Pylon
+5168857	18	FP Insight Station
+5169435	22	Superfortress Research
+5169765	23	Forge Research Registry
+5170097	13	Research Cell
+5170377	20	Closed Research Cell
+5170945	26	Advanced Teleport Division
+5171550	18	Cave Seal Controls
+5172420	11	Access Lift
+5173842	22	COM_Cache_Open_Trigger
+5174700	13	Gate Controls
+5176196	14	Architect Logs
+5177094	16	Analysis Chamber
+5201238	14	SHORTCUT_KNOWN
+5206589	15	PHASEWALL_KNOWN
+5216970	6	Matter
+5222321	9	Data Core
+5227705	12	Derelict Log
+5232981	17	Schematic Archive
+5238259	19	Imprinter Data Core
+5243523	16	CL-0N3 Data Core
+5248801	18	0b10 Backdoor Data
+5254063	12	A2 Data Core
+5259313	12	A7 Data Core
+5264563	16	MAIN.C Data Core
+5269821	19	Architect Data Core
+5275085	5	Scrap
+5280403	11	Protomatter
+5285817	10	Ion Engine
+5291234	15	Lgt. Ion Engine
+5296661	14	Backup Power I
+5302089	15	Imp. Ion Engine
+5307516	15	Rnf. Ion Engine
+5312943	15	Hvy. Ion Engine
+5318370	15	Cld. Ion Engine
+5323797	17	Sub. Power Source
+5329240	16	Deuterium Engine
+5334676	21	Lgt. Deuterium Engine
+5340122	16	Backup Power III
+5345555	12	Nuclear Core
+5350981	17	Lgt. Nuclear Core
+5356417	21	Imp. Deuterium Engine
+5361863	21	Rnf. Deuterium Engine
+5367309	21	Hyb. Deuterium Engine
+5372754	21	Hvy. Deuterium Engine
+5378200	21	Cld. Deuterium Engine
+5383646	17	Enh. Nuclear Core
+5389082	17	Mic. Nuclear Core
+5394518	17	Mak. Power Source
+5400062	23	Angular Momentum Engine
+5405522	28	Lgt. Angular Momentum Engine
+5410992	13	F-cell Engine
+5416415	12	Fission Core
+5421841	17	Lgt. Fission Core
+5427301	17	Hyb. Fission Core
+5432737	17	Fusion Compressor
+5438010	19	Cold Fusion Reactor
+5443457	13	Neutrino Core
+5448921	18	Lgt. Neutrino Core
+5454375	17	Rnf. Fission Core
+5459815	17	Enh. Fission Core
+5465251	17	Cld. Fission Core
+5470687	17	Mic. Fission Core
+5476123	14	Fusion Reactor
+5481552	18	Antimatter Reactor
+5486994	23	Lgt. Antimatter Reactor
+5492446	23	Rnf. Antimatter Reactor
+5497902	23	Hyb. Antimatter Reactor
+5503353	16	Backup Power VII
+5508787	17	MA-1KR's Cyclogen
+5514224	23	Ovr. Antimatter Reactor
+5519676	23	Hvy. Antimatter Reactor
+5525128	19	Mni. Fusion Reactor
+5530568	22	Imp. Fusion Compressor
+5535861	18	Mic. Neutrino Core
+5541315	21	Zio. Light DM Reactor
+5546767	21	Zio. Heavy DM Reactor
+5552219	16	Particle Reactor
+5557655	21	Lgt. Particle Reactor
+5563101	23	Mic. Antimatter Reactor
+5568553	21	Com. Particle Reactor
+5573999	23	Cld. Antimatter Reactor
+5579451	16	Graviton Reactor
+5584887	19	Asb. Flux Generator
+5590325	15	Sfc. Borg Power
+5595578	15	Quantum Reactor
+5601011	20	Lgt. Quantum Reactor
+5606454	20	Rnf. Quantum Reactor
+5611901	20	Imp. Quantum Reactor
+5617344	23	Exp. Antimatter Reactor
+5622796	21	Hyb. Graviton Reactor
+5628242	18	Zero-point Reactor
+5633693	20	Vortex Chain Reactor
+5639150	19	Singularity Reactor
+5644628	20	Cep. Zero-point Core
+5650083	12	Matter Drive
+5655331	9	Meta Core
+5666264	11	Lgt. Treads
+5671553	11	Imp. Treads
+5676842	11	Spk. Treads
+5682173	11	Arm. Treads
+5687473	11	Adv. Treads
+5692762	11	Ovr. Treads
+5698051	11	Med. Treads
+5703340	18	Imp. Medium Treads
+5708643	18	Spk. Medium Treads
+5713992	18	Arm. Medium Treads
+5719310	11	Hvy. Treads
+5724612	18	Ovr. Medium Treads
+5729915	10	Tri-treads
+5735209	9	Wartreads
+5740533	18	Adv. Medium Treads
+5745840	26	Enh. Armored Medium Treads
+5751170	17	Imp. Heavy Treads
+5756484	17	Hvy. Siege Treads
+5761802	17	Spk. Heavy Treads
+5767149	23	Vmp. Heavy Siege Treads
+5772646	18	DD-05H's Wartreads
+5777956	22	Biometal Medium Treads
+5783295	17	Arm. Heavy Treads
+5788611	17	Adv. Heavy Treads
+5793925	23	Imp. Heavy Siege Treads
+5799255	21	Centrium Heavy Treads
+5804584	10	Megatreads
+5809879	21	Biometal Heavy Treads
+5815200	26	Exp. Biometal Heavy Treads
+5820531	25	Enh. Armored Heavy Treads
+5825859	23	Adv. Heavy Siege Treads
+5831185	26	Hds. Centrium Heavy Treads
+5836510	27	Exp. Biometal Medium Treads
+5841843	19	DW-4LL's Griptreads
+5847158	23	Exp. Heavy Siege Treads
+5852484	12	Aluminum Leg
+5857962	17	Imp. Aluminum Leg
+5863450	16	Carbon-fiber Leg
+5868934	12	Titanium Leg
+5874412	17	Ovr. Titanium Leg
+5879900	7	VSS Leg
+5885363	21	Imp. Carbon-fiber Leg
+5890857	17	Imp. Titanium Leg
+5896345	24	Lgt. Armored Exoskeleton
+5901850	8	Mak. Leg
+5907349	16	Flexi-carbon Leg
+5912829	8	Arm. Leg
+5918298	12	Imp. VSS Leg
+5923771	23	Multireflex Exoskeleton
+5929313	20	Zio. Composite Leg I
+5934812	11	Thunder Leg
+5940360	24	Med. Armored Exoskeleton
+5945865	21	Ovr. Flexi-carbon Leg
+5951355	21	Enh. Flexi-carbon Leg
+5956845	16	Enh. Armored Leg
+5962330	15	Arachnoskeleton
+5967590	10	Myomer Leg
+5973074	12	Adv. VSS Leg
+5978547	10	Shield Leg
+5984019	24	Ovr. Armored Exoskeleton
+5989524	15	Adv. Myomer Leg
+5995006	21	Exp. Flexi-carbon Leg
+6000496	21	Zio. Composite Leg II
+6005997	10	Cargo Legs
+6011245	17	Etherial Tendrils
+6011685	12	Biometal Leg
+6017163	16	Imp. Thunder Leg
+6022721	24	Hvy. Armored Exoskeleton
+6028226	17	Enh. Biometal Leg
+6033714	15	Exp. Myomer Leg
+6039196	28	Enh. Multireflex Exoskeleton
+6044740	23	Tripod Weapons Platform
+6050015	22	T.R.O.L.L. Exoskeleton
+6055518	14	Asb. Alloy Leg
+6060988	12	Centrium Leg
+6066466	15	Hvy. Shield Leg
+6071948	17	Hds. Centrium Leg
+6077430	17	Exp. Biometal Leg
+6082926	12	Exp. VSS Leg
+6088399	23	Zio. Supercomposite Leg
+6093909	13	Potential Leg
+6099501	24	Exp. Armored Exoskeleton
+6105006	25	Cep. Biometal Exoskeleton
+6110510	18	Myomer Exoskeleton
+6116002	17	Sigix Exoskeleton
+6126816	5	Wheel
+6132061	10	Com. Wheel
+6137306	10	Arm. Wheel
+6142551	14	Sub. Monowheel
+6147819	16	Ovr. Scrapsphere
+6153074	15	Arm. Huge Wheel
+6158337	9	Ballwheel
+6163577	21	Ovr. Huge Scrapsphere
+6168842	9	Maxwheels
+6174086	14	Centrium Wheel
+6179340	19	Hds. Centrium Wheel
+6184606	10	Hover Unit
+6189840	19	Backup Propulsion I
+6195100	15	Imp. Hover Unit
+6200344	6	Airjet
+6205580	12	Aerolev Unit
+6210829	15	Asb. Hover Unit
+6216073	21	Backup Propulsion III
+6221337	14	Gravmag System
+6226594	17	Asb. Hover System
+6231842	11	Imp. Airjet
+6237092	11	Cld. Airjet
+6242352	19	Imp. Gravmag System
+6247619	17	Cld. Aerolev Unit
+6252892	11	Cmb. Airjet
+6258152	13	Gravmag Array
+6263407	15	Mak. Hover Unit
+6268696	15	Zio. Glidesys I
+6273960	15	Antigrav System
+6279220	20	Gyrokinetic Inverter
+6284493	14	Linear Gravjet
+6289750	19	Cld. Gravmag System
+6295027	19	Cmb. Gravmag System
+6300304	20	Imp. Antigrav System
+6305574	25	Imp. Gyrokinetic Inverter
+6310857	19	Imp. Linear Gravjet
+6316124	21	Backup Propulsion VII
+6321388	16	Zio. Glidesys II
+6326654	20	Cld. Antigrav System
+6331934	20	Cmb. Antigrav System
+6337234	14	Antigrav Array
+6342492	9	Hoverbase
+6347742	25	Exp. Gyrokinetic Inverter
+6353025	19	Cld. Linear Gravjet
+6358302	19	Cmb. Linear Gravjet
+6363579	20	Exp. Antigrav System
+6368845	13	Gravjet Array
+6374096	24	Cep. Combat Aerolev Unit
+6379379	23	Cep. Gyrokinetic System
+6384654	27	CL-0N3's Metamass Displacer
+6389930	11	Flight Unit
+6395166	11	VTOL Module
+6400410	16	Imp. Flight Unit
+6405656	19	Cesium-ion Thruster
+6410915	14	Surge Thruster
+6416166	16	Imp. VTOL Module
+6421420	26	Xenon Bombardment Thruster
+6426693	24	Imp. Cesium-ion Thruster
+6431962	16	Cld. VTOL Module
+6437226	16	Mak. Flight Unit
+6442513	22	Nuclear Pulse Thruster
+6447778	19	Imp. Surge Thruster
+6453039	27	Mni. Nuclear Pulse Thruster
+6458314	24	Cld. Cesium-ion Thruster
+6463583	19	Biomechanical Wings
+6468862	22	Field Propulsion Drive
+6474127	27	Cld. Nuclear Pulse Thruster
+6479412	24	Exp. Cesium-ion Thruster
+6484681	19	Nuclear Pulse Array
+6489940	18	Mak. Microthruster
+6495199	16	Impulse Thruster
+6500456	19	Adv. Surge Thruster
+6505717	27	Cld. Field Propulsion Drive
+6511002	22	Field Propulsion Array
+6516267	15	Diametric Drive
+6521532	18	Flying Fortress v7
+6526803	10	T-thruster
+6532037	24	Integrated Tracker Drive
+6537299	19	Etherial Propulsion
+6537743	10	Q-thruster
+6542983	17	Electron Diverter
+6548237	20	Imp. Diametric Drive
+6553504	21	Cld. Impulse Thruster
+6558781	22	Impulse Thruster Array
+6564046	11	Flightbrick
+6569296	15	Imp. Q-thruster
+6574546	15	Cld. Q-thruster
+6579818	15	Exp. Q-thruster
+6585068	24	Exp. Biomechanical Wings
+6590347	19	Exp. Surge Thruster
+6595616	22	Cep. Fieldthrust Drive
+6600889	12	Scrap Engine
+6606141	17	Arm. Scrap Engine
+6611403	10	Scrap Suit
+6616642	18	0bPrime Scrap Suit
+6621892	12	Matter Focus
+6627130	12	Desublimator
+6632368	15	Power Amplifier
+6637612	20	Adv. Power Amplifier
+6642866	20	Exp. Power Amplifier
+6648120	17	Thermal Generator
+6653368	22	Imp. Thermal Generator
+6658626	22	Adv. Thermal Generator
+6663884	22	Exp. Thermal Generator
+6669150	13	Cryofiber Web
+6674390	18	Imp. Cryofiber Web
+6679640	18	Adv. Cryofiber Web
+6684890	18	Exp. Cryofiber Web
+6690140	9	Heat Sink
+6695372	14	Imp. Heat Sink
+6700614	14	Mak. Heat Sink
+6705856	14	Adv. Heat Sink
+6711114	14	Exp. Heat Sink
+6716356	22	Cep. Phasing Heat Sink
+6721614	14	Cooling System
+6726860	19	Imp. Cooling System
+6732116	19	Adv. Cooling System
+6737372	19	Exp. Cooling System
+6742636	17	Sfc. Cooling Unit
+6747893	20	Mak. Coolant Network
+6753167	15	Coolant Network
+6758411	14	Asb. Nanovents
+6763653	20	2N-1CE's Frost Array
+6768907	15	Cep. Turbovents
+6774151	20	Disposable Heat Sink
+6779409	16	Coolant Injector
+6784659	21	Imp. Coolant Injector
+6789919	21	Adv. Coolant Injector
+6795198	21	Exp. Coolant Injector
+6800454	28	Mak. Microdissipator Network
+6805724	27	Cep. Thermoelectric Network
+6810992	17	Sml. Storage Unit
+6816240	17	Med. Storage Unit
+6821488	17	Lrg. Storage Unit
+6826740	17	Hcp. Storage Unit
+6831996	17	Huge Storage Unit
+6837252	18	Cargo Storage Unit
+6842502	13	Lgt. Humpback
+6847774	8	Humpback
+6853040	13	Vmp. Humpback
+6858453	13	Lightpack 2.0
+6863761	26	Cep. Antigrav Storage Unit
+6869027	12	Sml. Battery
+6874265	12	Med. Battery
+6879523	12	Lrg. Battery
+6884765	12	Hcp. Battery
+6890040	12	Com. Battery
+6895282	11	Energy Well
+6900522	16	Imp. Energy Well
+6905772	16	Adv. Energy Well
+6911053	16	Exp. Energy Well
+6916323	21	Cep. Chromion Battery
+6921579	12	Zio. Biocell
+6926825	18	Asb. Biocell Array
+6932075	18	Zio. Biocell Array
+6937333	12	Superbattery
+6942580	18	V4-D3R's Forcewell
+6947926	15	Sml. Matter Pod
+6953170	15	Med. Matter Pod
+6958414	15	Lrg. Matter Pod
+6963662	15	Hcp. Matter Pod
+6968910	15	Com. Matter Pod
+6974158	17	Matter Compressor
+6979410	22	Imp. Matter Compressor
+6984672	22	Adv. Matter Compressor
+6989934	22	Exp. Matter Compressor
+6995196	30	YI-UF0's Bottomless Matter Pit
+7000470	19	Cep. NT7 Matterbank
+7005722	21	Weight Redist. System
+7010978	26	Adv. Weight Redist. System
+7016244	19	Gravity Neutralizer
+7021496	24	Adv. Gravity Neutralizer
+7026778	23	Quantum Shading Machine
+7032038	21	Asb. Suspension Frame
+7037294	28	Adv. Quantum Shading Machine
+7042564	28	Cep. Dimensional Manipulator
+7047850	13	Sfc. Impeller
+7053099	14	Rocket Booster
+7058341	22	Asb. Metafiber Network
+7063599	24	Zio. Metafield Generator
+7068861	19	ST Field Compressor
+7074113	17	Siege Articulator
+7079361	18	Structural Scanner
+7084615	23	Deep Structural Scanner
+7089923	13	Plexus Tether
+7095163	12	Trap Scanner
+7100405	17	Imp. Trap Scanner
+7105657	17	Mak. Trap Scanner
+7110925	17	Adv. Trap Scanner
+7116208	16	Machine Analyzer
+7121458	12	Triangulator
+7126708	22	Visual Processing Unit
+7131986	11	Sub. Optics
+7137244	27	Adv. Visual Processing Unit
+7142516	18	Enh. Optical Array
+7147770	16	Sfc. Sightfinder
+7153025	18	Exp. Optical Array
+7158279	17	Spectral Analyzer
+7163531	12	Sensor Array
+7168773	17	Imp. Sensor Array
+7174025	17	Adv. Sensor Array
+7179277	17	Lrn. Sensor Array
+7184529	17	Mak. Sensor Array
+7189797	17	Exp. Sensor Array
+7195049	18	Signal Interpreter
+7200303	23	Imp. Signal Interpreter
+7205567	23	Adv. Signal Interpreter
+7210831	23	Exp. Signal Interpreter
+7216095	19	Active Sensor Suite
+7221347	24	Exp. Active Sensor Suite
+7226609	10	IFF Parser
+7231843	15	Lrn. IFF Parser
+7237087	17	Zeronet Interface
+7242335	15	Terrain Scanner
+7247583	20	Imp. Terrain Scanner
+7252841	20	Adv. Terrain Scanner
+7258099	20	Mak. Terrain Scanner
+7263373	20	Lrn. Terrain Scanner
+7268631	20	Exp. Terrain Scanner
+7273889	20	Surveybot 24 Scanner
+7279143	22	Terrain Scan Processor
+7284405	27	Imp. Terrain Scan Processor
+7289677	27	Mak. Terrain Scan Processor
+7294991	27	Adv. Terrain Scan Processor
+7300263	27	Exp. Terrain Scan Processor
+7305543	17	Surveybot 17 Chip
+7310791	17	Surveybot 24 Chip
+7316083	16	Seismic Detector
+7321333	25	Transport Network Coupler
+7326597	12	Modified TNC
+7331844	20	Encrypted Comm Array
+7337098	27	0b10 Decoder Chip [Generic]
+7342450	26	0b10 Decoder Chip [Looter]
+7347736	25	0b10 Decoder Chip [Scout]
+7353068	30	0b10 Decoder Chip [Skirmisher]
+7358394	15	0b10 Alert Chip
+7363647	26	Salvage Targeting Computer
+7368913	31	Imp. Salvage Targeting Computer
+7374189	31	Mak. Salvage Targeting Computer
+7379481	31	Adv. Salvage Targeting Computer
+7384757	31	Exp. Salvage Targeting Computer
+7390033	21	Partition Strike Chip
+7395289	17	Asb. Combat Suite
+7400537	18	Targeting Computer
+7405787	23	Imp. Targeting Computer
+7411051	23	Mak. Targeting Computer
+7416331	23	Adv. Targeting Computer
+7421603	23	Exp. Targeting Computer
+7426867	19	Sfc. Target Tracker
+7432128	20	Multitargeting Array
+7437382	26	Cep. Hypertargeting System
+7442648	28	Cep. Countertargeting System
+7447918	27	Tactical Coordination Suite
+7453222	31	Cep. Networked Targeting System
+7458498	20	Melee Analysis Suite
+7463756	25	Imp. Melee Analysis Suite
+7469028	25	Adv. Melee Analysis Suite
+7474300	25	Exp. Melee Analysis Suite
+7479568	23	Cep. Melee Reflex Suite
+7484828	31	Cep. Projectile Intercept Suite
+7490104	26	Launcher Guidance Computer
+7495374	31	Imp. Launcher Guidance Computer
+7500654	31	Adv. Launcher Guidance Computer
+7505934	31	Exp. Launcher Guidance Computer
+7511210	12	Weapon Mount
+7516452	23	Cep. Weapon Articulator
+7521712	15	Target Analyzer
+7526960	20	Imp. Target Analyzer
+7532218	20	Adv. Target Analyzer
+7537476	20	Exp. Target Analyzer
+7542734	13	Core Analyzer
+7547996	18	Exp. Core Analyzer
+7553250	24	Cep. Core Analysis Suite
+7558512	24	Armor Integrity Analyzer
+7563778	29	Imp. Armor Integrity Analyzer
+7569054	29	Exp. Armor Integrity Analyzer
+7574330	17	Recoil Stabilizer
+7579582	22	Adv. Recoil Stabilizer
+7584844	21	Cep. Recoil Nullifier
+7590100	13	Matter Filter
+7595344	18	Prc. Matter Filter
+7600598	13	Energy Filter
+7605842	18	Prc. Energy Filter
+7611096	16	Particle Charger
+7616346	21	Imp. Particle Charger
+7621606	21	Adv. Particle Charger
+7626878	20	Particle Accelerator
+7632136	25	Imp. Particle Accelerator
+7637404	25	Adv. Particle Accelerator
+7642668	14	Kinecellerator
+7647914	19	Imp. Kinecellerator
+7653170	19	Adv. Kinecellerator
+7658422	19	Exp. Kinecellerator
+7663674	13	Expert System
+7668914	19	Heavy Servo Lattice
+7674170	20	VL-GR5's Timing Chip
+7679424	15	Launcher Loader
+7684672	17	Quantum Capacitor
+7689924	22	Mni. Quantum Capacitor
+7695182	13	Weapon Cycler
+7700426	18	Imp. Weapon Cycler
+7705680	18	Adv. Weapon Cycler
+7710934	18	Exp. Weapon Cycler
+7716184	14	Microactuators
+7721430	13	Nanoactuators
+7726674	14	Femtoactuators
+7731920	14	Actuator Array
+7737166	19	Imp. Actuator Array
+7742422	19	Adv. Actuator Array
+7747678	19	Exp. Actuator Array
+7752934	13	Force Booster
+7758178	18	Imp. Force Booster
+7763432	18	Adv. Force Booster
+7768686	18	Exp. Force Booster
+7773936	16	Stasis Canceller
+7779182	19	Transmission Jammer
+7784438	24	Mak. Transmission Jammer
+7789720	24	Imp. Transmission Jammer
+7794986	24	Adv. Transmission Jammer
+7800252	24	Exp. Transmission Jammer
+7805518	17	Jamming Amplifier
+7810770	9	ECM Suite
+7816006	14	Mak. ECM Suite
+7821268	14	Adv. ECM Suite
+7826514	14	Exp. ECM Suite
+7831760	21	Active Sensor Spoofer
+7837064	23	Reaction Control System
+7842324	28	Imp. Reaction Control System
+7847594	28	Adv. Reaction Control System
+7852864	28	Exp. Reaction Control System
+7858134	18	Cep. Reaction Jets
+7863384	13	Phase Shifter
+7868624	18	Imp. Phase Shifter
+7873874	18	Adv. Phase Shifter
+7879124	18	Exp. Phase Shifter
+7884374	23	Cep. Phase Shift Module
+7889634	25	Sfc. Targeting Obfuscator
+7894907	15	Cloaking Device
+7900155	20	Mak. Cloaking Device
+7905429	20	Imp. Cloaking Device
+7910687	20	Adv. Cloaking Device
+7915945	20	Exp. Cloaking Device
+7921203	15	Cep. Cloak Mesh
+7926447	19	Cloak of Protection
+7931708	14	5H-AD0's Cloak
+7936950	7	ID Mask
+7942178	14	Core Shielding
+7947424	19	Imp. Core Shielding
+7952680	19	Mak. Core Shielding
+7957952	19	Exp. Core Shielding
+7963208	15	Cep. Core Shell
+7968452	15	Power Shielding
+7973700	20	Imp. Power Shielding
+7978958	20	Mak. Power Shielding
+7984232	20	Exp. Power Shielding
+7989490	20	Propulsion Shielding
+7994748	25	Imp. Propulsion Shielding
+8000016	25	Mak. Propulsion Shielding
+8005300	25	Exp. Propulsion Shielding
+8010568	17	Utility Shielding
+8015820	22	Imp. Utility Shielding
+8021082	22	Mak. Utility Shielding
+8026360	22	Exp. Utility Shielding
+8031622	16	Weapon Shielding
+8036872	21	Imp. Weapon Shielding
+8042156	21	Mak. Weapon Shielding
+8047432	21	Exp. Weapon Shielding
+8052700	18	Zio. Weapon Casing
+8057958	16	Backup Plating I
+8063204	18	Backup Plating III
+8068454	18	Backup Plating VII
+8073720	18	Lgt. Armor Plating
+8078986	18	Med. Armor Plating
+8084244	18	Hvy. Armor Plating
+8089502	19	Zio. Light Carapace
+8094762	19	Zio. Heavy Carapace
+8100022	24	Hrd. Light Armor Plating
+8105292	25	Hrd. Medium Armor Plating
+8110576	24	Hrd. Heavy Armor Plating
+8115850	24	Imp. Light Armor Plating
+8121120	25	Imp. Medium Armor Plating
+8126392	24	Imp. Heavy Armor Plating
+8131666	24	Mak. Light Armor Plating
+8136948	25	Mak. Medium Armor Plating
+8142232	24	Mak. Heavy Armor Plating
+8147518	24	Lyr. Light Armor Plating
+8152788	25	Lyr. Medium Armor Plating
+8158060	24	Lyr. Heavy Armor Plating
+8163334	9	Gun Armor
+8168571	28	Centrium Light Armor Plating
+8173841	29	Centrium Medium Armor Plating
+8179113	28	Centrium Heavy Armor Plating
+8184383	23	Centrium Linked Plating
+8189643	16	Reactive Plating
+8194893	21	Med. Reactive Plating
+8200153	20	Mak. Kinetic Plating
+8205427	21	Hvy. Reactive Plating
+8210691	18	Superdense Plating
+8215941	18	Reflective Plating
+8221195	23	Med. Reflective Plating
+8226459	20	Mak. Thermal Plating
+8231733	23	Hvy. Reflective Plating
+8237001	17	8R-AWN's Armor/TH
+8242249	17	8R-AWN's Armor/EX
+8247513	17	Insulated Plating
+8252765	22	Med. Insulated Plating
+8258027	22	Hvy. Insulated Plating
+8263293	14	Damper Plating
+8268535	19	Zio. Shade Carapace
+8273791	16	Zio. Shade Armor
+8279041	16	Asb. Alloy Armor
+8284287	21	Sfc. Absorption Layer
+8289552	19	Mak. Ablative Armor
+8294852	20	Active Cooling Armor
+8300106	12	Scrap Shield
+8305344	17	Enh. Scrap Shield
+8310592	18	Shield of Reprisal
+8315842	13	Powered Armor
+8321086	18	Imp. Powered Armor
+8326352	18	Adv. Powered Armor
+8331606	18	Exp. Powered Armor
+8336868	16	1C-UTU's Buckler
+8342114	12	Tower Shield
+8347375	19	DW-4LL's Blast Wall
+8352635	13	V4-D3R's Cape
+8357893	25	Lgt. Regenerative Plating
+8363165	25	Med. Regenerative Plating
+8368429	25	Hvy. Regenerative Plating
+8373701	11	SHELL Armor
+8378937	9	Wyrmplate
+8384169	17	Greater Wyrmplate
+8389417	9	Wyrmscale
+8394649	15	Cep. RG22 Armor
+8399893	11	Phase Armor
+8405145	18	Vmp. Brace Plating
+8410584	14	Graphene Brace
+8415830	12	Plateshifter
+8421068	12	Focal Shield
+8426310	17	Imp. Focal Shield
+8431586	17	Adv. Focal Shield
+8436838	17	Exp. Focal Shield
+8442090	14	Thermal Shield
+8447336	19	Imp. Thermal Shield
+8452592	19	Adv. Thermal Shield
+8457848	19	Exp. Thermal Shield
+8463104	15	Thermal Barrier
+8468360	20	Sfc. Personal Shield
+8473623	18	Cep. Beam Splitter
+8478873	21	Thermal Defense Suite
+8484133	26	Imp. Thermal Defense Suite
+8489419	26	Adv. Thermal Defense Suite
+8494705	26	Exp. Thermal Defense Suite
+8499983	23	Shock Absorption System
+8505247	28	Imp. Shock Absorption System
+8510521	28	Exp. Shock Absorption System
+8515795	9	EM Shield
+8521031	14	Adv. EM Shield
+8526277	14	Exp. EM Shield
+8531523	19	EM Disruption Field
+8536779	24	Adv. EM Disruption Field
+8542045	24	Exp. EM Disruption Field
+8547311	25	ME-RLN's Chromatic Screen
+8552575	19	Hardlight Generator
+8557831	24	Imp. Hardlight Generator
+8563097	24	Adv. Hardlight Generator
+8568363	24	Exp. Hardlight Generator
+8573625	23	Cep. Hardlight Director
+8578885	16	Shield Generator
+8584135	21	Imp. Shield Generator
+8589395	21	Adv. Shield Generator
+8594655	21	Exp. Shield Generator
+8599915	11	Force Field
+8605155	16	Imp. Force Field
+8610405	16	Adv. Force Field
+8615655	16	Exp. Force Field
+8620905	23	7V-RTL's Ultimate Field
+8626165	22	Vortex Field Projector
+8631423	13	Remote Shield
+8636667	18	Imp. Remote Shield
+8641921	18	Adv. Remote Shield
+8647195	18	Exp. Remote Shield
+8652445	18	Remote Force Field
+8657699	23	Imp. Remote Force Field
+8662963	23	Adv. Remote Force Field
+8668235	21	QV-33N's Drone Shield
+8673491	19	AEGIS Remote Shield
+8678743	18	Cep. Energy Mantle
+8683993	16	Phase Redirector
+8689239	17	Field Manipulator
+8694636	16	Energy Deflector
+8699932	20	Point Defense System
+8705194	25	Imp. Point Defense System
+8710466	25	Adv. Point Defense System
+8715762	23	Cep. Antimissile System
+8721026	9	EX Chip 1
+8726258	13	Hacking Suite
+8731502	18	Mak. Hacking Suite
+8736772	18	Imp. Hacking Suite
+8742042	18	Adv. Hacking Suite
+8747304	18	Exp. Hacking Suite
+8752558	13	System Mapper
+8757798	20	Deep Network Scanner
+8763060	23	Cep. Network Penetrator
+8768320	20	Architect God Chip A
+8773574	9	EX Chip 2
+8778806	13	System Shield
+8784050	18	Mak. System Shield
+8789320	18	Imp. System Shield
+8794574	18	Adv. System Shield
+8799840	18	Exp. System Shield
+8805094	13	Ghost Barrier
+8810334	14	Quantum Router
+8815576	20	Architect God Chip D
+8820830	15	Authchip [R/NC]
+8826240	19	Authchip [R/Combat]
+8831689	16	Authchip [Power]
+8836987	21	Authchip [Propulsion]
+8842300	17	Authchip [Device]
+8847599	18	Authchip [Storage]
+8852901	20	Authchip [Processor]
+8858223	16	Authchip [Armor]
+8863519	17	Authchip [Weapon]
+8868813	18	Relay Coupler [NC]
+8874251	17	Relay Coupler [C]
+8879596	23	Relay Coupler [Swarmer]
+8884900	22	Relay Coupler [Cutter]
+8890201	21	Relay Coupler [Grunt]
+8895499	23	Relay Coupler [Brawler]
+8900819	23	Relay Coupler [Duelist]
+8906123	22	Relay Coupler [Sentry]
+8911424	26	Relay Coupler [Demolisher]
+8916737	26	Relay Coupler [Specialist]
+8922050	22	Relay Coupler [Hunter]
+8927351	21	Relay Coupler [Heavy]
+8932676	24	Relay Coupler [Behemoth]
+8937983	26	Relay Coupler [Programmer]
+8943312	21	Relay Coupler [Proto]
+8948635	12	Skeleton Box
+8953882	19	01-MTF's Autohacker
+8959161	16	Sfc. Door Spiker
+8964416	24	Component Analysis Suite
+8969678	29	Imp. Component Analysis Suite
+8974950	29	Adv. Component Analysis Suite
+8980222	26	A0-MCA's Component Scanner
+8985488	17	Tech Extrapolator
+8990741	25	Dynamic Insulation System
+8996005	30	Imp. Dynamic Insulation System
+9001279	30	Adv. Dynamic Insulation System
+9006553	12	System Guard
+9011791	17	Imp. System Guard
+9017039	17	Exp. System Guard
+9022287	17	Corruption Screen
+9027535	22	Imp. Corruption Screen
+9032793	22	Adv. Corruption Screen
+9038051	25	System Restoration Module
+9043315	30	Mak. System Restoration Module
+9048613	30	Imp. System Restoration Module
+9053887	30	Adv. System Restoration Module
+9059161	15	System Purifier
+9064405	20	Exp. System Purifier
+9069659	12	Tractor Beam
+9074901	17	Hpw. Tractor Beam
+9080153	17	Lrn. Tractor Beam
+9085405	20	Cep. Matter Streamer
+9090659	27	Mobile Refinery Mk. CCLXVII
+9095927	14	Trap Extractor
+9101178	19	Imp. Trap Extractor
+9106439	19	Adv. Trap Extractor
+9111712	19	Exp. Trap Extractor
+9116981	19	Trap Reconfigurator
+9122242	12	Recalibrator
+9127480	17	Imp. Recalibrator
+9132728	17	Adv. Recalibrator
+9137976	17	Exp. Recalibrator
+9143224	15	Crosscalibrator
+9148468	20	Field Recycling Unit
+9153726	25	Imp. Field Recycling Unit
+9158994	25	Adv. Field Recycling Unit
+9164262	25	Exp. Field Recycling Unit
+9169530	17	Sfc. Materializer
+9174803	9	Drone Bay
+9180216	11	Z-Drone Bay
+9185635	14	Mni. Drone Bay
+9191063	17	Mapping Drone Bay
+9196548	14	Adv. Drone Bay
+9201980	14	Bomb Drone Bay
+9207518	15	Thief Drone Bay
+9212949	15	Decoy Drone Bay
+9218477	16	Splice Drone Bay
+9223911	16	Combat Drone Bay
+9229345	17	Assault Drone Bay
+9234782	17	Stealth Drone Bay
+9240219	15	Swarm Drone Bay
+9245650	20	Supersonic Drone Bay
+9251100	16	Sensor Drone Bay
+9256534	17	Hacking Drone Bay
+9262118	21	Minesniffer Drone Bay
+9267718	13	Army-in-a-Box
+9273210	16	Master Drone Bay
+9278802	21	Cep. Impact Drone Bay
+9284246	12	Wardrone Bay
+9289668	12	Cobbler Unit
+9294906	18	Bomb Factory No. 2
+9300171	20	Mobile Assembly Unit
+9305425	20	QV-33N's Launch Deck
+9310679	21	GL-D0S's Turretformer
+9315935	21	Sfc. Borg Regenerator
+9321200	14	Heart of Steel
+9326448	12	Scrapoid Pod
+9331704	10	GOLEM Unit
+9336969	19	Sfc. Transmogrifier
+9342246	10	PSU Rigger
+9347489	14	Machine Rigger
+9352763	23	Sfc. Interdiction Field
+9358032	14	Sfc. Autominer
+9363283	11	Phasing AFG
+9368519	22	AS-neutralizer No. 17b
+9373777	16	V3-11A's Pendant
+9379023	16	Amulet of Y3-NDR
+9384269	22	X0-1V1's Piety Tracker
+9389547	11	Chronowheel
+9394796	10	Power Bank
+9400035	12	Rainbow Chip
+9405296	12	Procsplitter
+9410539	32	VL-GR5's Exoskeleton "Deathgrip"
+9415822	28	Dimensional Node Initializer
+9421092	30	Transdimensional Reconstructor
+9426374	35	Hpw. Transdimensional Reconstructor
+9431666	15	Supercharged TR
+9436926	13	Core Expander
+9442166	16	Core Regenerator
+9447412	23	Integrity Redistributor
+9452672	21	Integrated Dissipator
+9457928	34	Supercharged Integrated Dissipator
+9463210	33	Integrated Thermoelectric Network
+9468510	18	Integrated Reactor
+9473760	31	Supercharged Integrated Reactor
+9479036	19	Integrated Mediator
+9484288	22	Emergency Decompositor
+9489546	13	Core Membrane
+9494786	28	Navigation Efficiency Matrix
+9500056	17	Core Reset Matrix
+9505304	20	Subatomic Replicator
+9510558	9	Terrabomb
+9515794	23	Core Physics Calibrator
+9521062	25	Personal Teleporter v0.10
+9526395	8	Telecube
+9531650	23	Cep. Navigation Harness
+9536915	31	Supercharged Navigation Harness
+9542196	10	Blink Core
+9547434	19	Spacefold Activator
+9552686	15	Microwarp Drive
+9557930	12	LC Capacitor
+9563173	9	LRC Armor
+9568405	11	LRC Storage
+9573641	15	LRC Energy Well
+9578885	21	LRC Matter Compressor
+9584141	23	LRC Inertial Stabilizer
+9589401	13	LRC Insulator
+9594647	31	Cep. Nanofilaments [Conductive]
+9599937	28	Cep. Nanofilaments [Tensile]
+9605227	30	Cep. Nanofilaments [Polyglass]
+9610523	30	Cep. Nanofilaments [Endoweave]
+9615831	12	EM Pulse Gun
+9621082	17	Hvy. EM Pulse Gun
+9626343	10	EM Shotgun
+9631585	15	Imp. EM Shotgun
+9636837	11	Shock Rifle
+9642086	8	Riot Gun
+9647364	15	Hvy. EM Shotgun
+9652616	13	Lightning Gun
+9657873	13	Hvy. Riot Gun
+9663161	13	Arc Projector
+9668425	16	Prc. Shock Rifle
+9673684	16	Hpw. Shock Rifle
+9678943	11	Arc Thrower
+9684222	18	Imp. Lightning Gun
+9689509	28	D4-RBY's Behemoth Befriender
+9694808	11	Tesla Rifle
+9700057	18	Imp. Arc Projector
+9705331	16	Hvy. Tesla Rifle
+9710590	19	Hyp. EM Gauss Rifle
+9715881	16	Imp. Arc Thrower
+9721170	15	Antisys Shotgun
+9726438	21	01-MTF's Shockpuncher
+9731720	16	Shockbolt Module
+9736992	11	Gamma Rifle
+9742241	22	Tachyon Dispersion Ray
+9747540	11	Immobilizer
+9752780	20	Electrostorm Shotgun
+9758237	23	Modified EM Gauss Rifle
+9763536	10	AWS/EX-DEC
+9768823	16	Enh. Gamma Rifle
+9774094	25	Cep. Lightning Penetrator
+9779401	10	Med. Laser
+9784659	10	Sml. Laser
+9789897	15	Salvaging Laser
+9795158	14	Backup Laser I
+9800404	10	Beam Rifle
+9805650	12	Particle Gun
+9810904	12	Spread Laser
+9816146	17	Imp. Medium Laser
+9821398	10	Sub. Laser
+9826654	8	Autobeam
+9831896	11	Field Laser
+9837140	11	Pulse Rifle
+9842393	16	Ovr. Pulse Rifle
+9847652	16	Backup Laser III
+9852902	17	Hvy. Particle Gun
+9858170	15	Prc. Beam Rifle
+9863430	15	Adv. Beam Rifle
+9868710	10	Hvy. Laser
+9873952	13	Gatling Laser
+9879200	16	Cld. Pulse Rifle
+9884463	16	Hpw. Field Laser
+9889717	17	Imp. Spread Laser
+9894973	10	Mak. Laser
+9900256	11	Sfc. X0-Gun
+9905496	12	Plasma Rifle
+9910752	13	Thermic Laser
+9916000	10	Beamcaster
+9921284	11	Force Rifle
+9926557	16	Imp. Heavy Laser
+9931811	11	Storm Laser
+9937060	12	Zio. Laser-S
+9942310	15	Sfc. Borg Laser
+9947567	8	Wave Gun
+9952813	19	Variable Charge Gun
+9958073	15	Hvy. Beamcaster
+9963367	15	Ovr. Beamcaster
+9968625	17	Cld. Plasma Rifle
+9973891	16	Enh. Force Rifle
+9979154	18	Hvy. Gatling Laser
+9984420	13	Zio. Phaser-S
+9989676	9	Phase Gun
+9994925	16	Dispersion Rifle
+10000193	16	Backup Laser VII
+10005443	12	Plasma Storm
+10010819	17	Adv. Plasma Rifle
+10016085	13	Hvy. Wave Gun
+10021341	24	Adv. Variable Charge Gun
+10026611	14	Cld. Phase Gun
+10031870	18	Lrn. Gatling Laser
+10037173	8	Warp Gun
+10042427	12	Vortex Rifle
+10047669	12	Zio. Laser-M
+10052919	11	AWS/Thermal
+10058217	8	PD Laser
+10063451	23	KN-7UR's Autopenetrator
+10068748	11	Stealth Gun
+10074030	13	Quantum Rifle
+10079289	18	Ovr. Quantum Rifle
+10084554	14	Prc. Phase Gun
+10089813	21	Hvy. Dispersion Rifle
+10095091	14	Vortex Shotgun
+10100337	11	Vortex Rail
+10105607	15	Thermal Shotgun
+10110870	18	Piercelight Module
+10116168	13	Zio. Phaser-M
+10121424	18	Enh. Quantum Rifle
+10126689	12	Zio. Laser-H
+10131939	18	Hvy. Quantum Rifle
+10137204	13	Zio. Phaser-H
+10142460	12	Gatling Beam
+10147721	26	Cep. Variable Chargecaster
+10153001	23	Cep. Disintegration Ray
+10158283	14	Sigix Sheargun
+10163559	23	Modified Sigix Sheargun
+10168865	20	Lgt. EM Pulse Cannon
+10174132	15	EM Pulse Cannon
+10179405	20	Imp. EM Pulse Cannon
+10184672	13	Proton Cannon
+10189926	18	Lrn. Proton Cannon
+10195190	16	Disruptor Cannon
+10200453	18	Hvy. Proton Cannon
+10205717	11	HERF Cannon
+10210965	21	Hvy. Disruptor Cannon
+10216238	18	Cld. Proton Cannon
+10221502	19	Proton Burst Cannon
+10226768	16	Com. HERF Cannon
+10232026	21	Sfc. Borg Joltstriker
+10237295	22	Latent Energy Streamer
+10242708	25	NK-0LA's Tesla Doomcannon
+10247993	4	EMDS
+10253242	21	Hpw. Disruptor Cannon
+10258515	11	Beam Cannon
+10263767	15	Particle Cannon
+10269031	16	Adv. Beam Cannon
+10274293	16	Sub. Beam Cannon
+10279573	20	Hvy. Particle Cannon
+10284851	10	Ion Cannon
+10290123	13	Plasma Cannon
+10295385	15	Hvy. Ion Cannon
+10300648	20	Cld. Particle Cannon
+10305922	12	Phase Cannon
+10311181	18	Hvy. Plasma Cannon
+10316453	18	Cld. Plasma Cannon
+10321721	15	Com. Ion Cannon
+10326980	16	Ion Burst Cannon
+10332241	18	Adv. Plasma Cannon
+10337513	17	Hvy. Phase Cannon
+10342782	17	Ovr. Phase Cannon
+10348043	14	Neutron Cannon
+10353308	14	Powered Cannon
+10358570	14	Sfc. X0-Cannon
+10363816	18	Matter Neutralizer
+10369101	19	Hvy. Neutron Cannon
+10374376	17	Lrn. Phase Cannon
+10379641	17	Cld. Phase Cannon
+10384906	13	Vortex Cannon
+10390150	18	Gui. Plasma Cannon
+10395545	22	Sfc. Borg Pulseblaster
+10400824	11	Nova Cannon
+10406080	16	Ovr. Nova Cannon
+10411338	23	Imp. Matter Neutralizer
+10416621	19	Exp. Thermic Cannon
+10421877	13	Vortex Driver
+10427141	17	Zio. Alpha Cannon
+10432410	17	Asb. Focal Cannon
+10437662	16	Enh. Nova Cannon
+10442928	8	Firepult
+10448295	11	YOLO Cannon
+10453682	16	Potential Cannon
+10459056	11	Warp Cannon
+10464336	16	Cld. Nova Cannon
+10469594	11	Null Cannon
+10474842	18	Cep. Plasma Driver
+10480131	17	Hyp. Alpha Cannon
+10485447	24	Zio. Alpha Cannon Mk. II
+10490726	21	Imp. Potential Cannon
+10496110	30	Cld. Directed Potential Cannon
+10501544	27	Multinova Projection Cannon
+10506844	13	Disintegrator
+10512129	11	Core Cannon
+10517389	17	Sigix Shearcannon
+10522671	16	Drained L-Cannon
+10528037	8	L-Cannon
+10533385	21	BFG-9k Vortex Edition
+10538667	13	Assault Rifle
+10543922	10	Asb. Rifle
+10549160	18	Lgt. Assault Rifle
+10554425	8	Bolt Gun
+10559699	18	Hvy. Assault Rifle
+10564964	7	Autogun
+10570207	7	Shotgun
+10575443	12	Battle Rifle
+10580727	16	Asb. Heavy Rifle
+10585977	16	Sub. Machine Gun
+10591252	18	Imp. Assault Rifle
+10596517	7	Minigun
+10601760	12	Hpw. Shotgun
+10607010	12	Asb. Shotgun
+10612256	11	Barrage Gun
+10617563	16	Ovr. Barrage Gun
+10622824	12	Enh. Autogun
+10628081	11	Gauss Rifle
+10633346	16	Asb. Gauss Rifle
+10638608	8	Flak Gun
+10643846	18	Prc. Assault Rifle
+10649115	17	Hvy. Battle Rifle
+10654413	17	Mak. Shrapnel Gun
+10659713	8	Coil Gun
+10664975	16	Hyp. Gauss Rifle
+10670261	16	Hvy. Machine Gun
+10675522	22	Imp. Heavy Machine Gun
+10680795	16	Com. Gauss Rifle
+10686066	23	XL Autogun Subcomponent
+10691341	18	Sfc. Borg Chaingun
+10696604	13	KE Penetrator
+10701878	13	Hyp. Coil Gun
+10707157	13	Ovr. Coil Gun
+10712457	18	Imp. KE Penetrator
+10717741	13	Enh. Coil Gun
+10723013	13	Com. Coil Gun
+10728281	7	Railgun
+10733541	18	Adv. KE Penetrator
+10738825	14	Linked Autogun
+10744082	9	AWS/Gauss
+10749401	12	Hyp. Railgun
+10754682	12	Ovr. Railgun
+10759948	15	Helical Railgun
+10765227	12	Com. Railgun
+10770493	15	Kinetic Shotgun
+10775761	16	XL Autogun Array
+10781133	19	DW-4LL's Slamshotty
+10786401	19	DW-4LL's Megashotty
+10791669	20	6S-H0T's Six Shooter
+10797066	18	12-ASH's Boomstick
+10802333	16	8R-AWN's Boregun
+10807613	9	Multirail
+10812877	14	Hyp. Multirail
+10818158	18	Cep. XC Strikerail
+10823442	21	5H-AD0's Sniper Rifle
+10828735	17	A3's Sniper Rifle
+10834024	11	Lgt. Cannon
+10839272	17	Imp. Light Cannon
+10844524	13	Battle Cannon
+10849810	14	Assault Cannon
+10855071	19	Hvy. Assault Cannon
+10860358	11	Flak Cannon
+10865602	19	Adv. Assault Cannon
+10870873	12	Gauss Cannon
+10876140	11	Slug Cannon
+10881436	19	Mni. Assault Cannon
+10886703	20	Siege Cannon Replica
+10892118	28	Magnetic Acceleration Cannon
+10897415	16	Hvy. Flak Cannon
+10902669	11	Bore Cannon
+10907976	17	Antimatter Cannon
+10913242	12	Siege Cannon
+10918640	11	Mass Driver
+10923914	16	Hvy. Mass Driver
+10929206	17	Enh. Gauss Cannon
+10934499	17	Hyp. Gauss Cannon
+10939787	16	Ovr. Bore Cannon
+10945068	20	Tri-rail Accelerator
+10950334	15	Hardcell Cannon
+10955598	17	Hvy. Gauss Cannon
+10960895	16	Hyp. Mass Driver
+10966190	15	Hvy. Autocannon
+10971452	10	DAS Cannon
+10976690	22	Lgt. Antimatter Cannon
+10981966	21	Sfc. Borg Chaincannon
+10987235	18	Linear Accelerator
+10992503	23	Hvy. Linear Accelerator
+10997789	23	Ovr. Linear Accelerator
+11003063	16	Com. Mass Driver
+11008343	20	Hvy. Hardcell Cannon
+11013613	20	Enh. Hardcell Cannon
+11018887	23	Com. Linear Accelerator
+11024161	23	Hyp. Linear Accelerator
+11029458	23	Hcl. Linear Accelerator
+11034732	15	Graviton Cannon
+11039992	12	Blast Cannon
+11045343	24	P1-3CE's Gatling Flakker
+11050620	17	Hvy. Siege Cannon
+11056028	14	AWS/Autocannon
+11061346	10	Perforator
+11066622	19	Cep. Miniperforator
+11071916	12	Omega Cannon
+11077167	23	Cep. Helical Railcannon
+11082462	21	Cep. Heavy Railcannon
+11087754	20	PL-3XN's Obliterator
+11093501	11	EMP Blaster
+11098763	19	Shock Bomb Launcher
+11104037	16	Adv. EMP Blaster
+11109309	23	Proton Missile Launcher
+11114595	28	Imp. Proton Missile Launcher
+11119891	16	Gui. EMP Blaster
+11125205	24	Hvy. Shock Bomb Launcher
+11130494	19	Tesla Bomb Launcher
+11135768	28	Hvy. Proton Missile Launcher
+11141069	24	Com. Tesla Bomb Launcher
+11146353	16	Gamma Bomb Array
+11151621	21	Enh. Gamma Bomb Array
+11156899	18	Gamma Driveblaster
+11162176	25	Cep. EMP Blanket Launcher
+11167462	16	Grenade Launcher
+11172727	15	Rocket Launcher
+11177989	21	Mni. Grenade Launcher
+11183264	22	Sub. Shrapnel Launcher
+11188565	21	Imp. Grenade Launcher
+11193844	16	Missile Launcher
+11199113	14	Concussive RPG
+11204648	20	YI-UF0's Doublenader
+11209921	20	Hvy. Rocket Launcher
+11215202	21	Hvy. Missile Launcher
+11220486	21	Gui. Missile Launcher
+11225774	21	Prc. Grenade Launcher
+11231053	12	Rocket Array
+11236313	21	Lrn. Missile Launcher
+11241597	19	Imp. Concussive RPG
+11247142	20	Prc. Rocket Launcher
+11252418	20	Scatter Rocket Array
+11257694	18	Smartbomb Launcher
+11262973	23	Mni. Smartbomb Launcher
+11268262	23	Tiamat Missile Launcher
+11273552	13	Thermoblaster
+11278800	19	Micro-nuke Launcher
+11284078	19	Adv. Concussive RPG
+11289623	10	Zip Rocket
+11294946	24	Neutron Missile Launcher
+11300239	16	Sfc. X0-Launcher
+11305493	20	Fusion Bomb Launcher
+11310774	25	Hellfire Missile Launcher
+11316070	24	Adv. Micro-nuke Launcher
+11321358	24	Tactical Quantum Warhead
+11326647	25	Vortex Catalyst Activator
+11331927	22	Chain Missile Launcher
+11337210	25	Sfc. Borg Pulsar Launcher
+11342498	25	Ragnarok Missile Launcher
+11347794	27	Cep. Rapid Grenade Launcher
+11353117	26	Point Singularity Launcher
+11358413	24	Gui. Micro-nuke Launcher
+11363706	33	Cep. Concussive Dispersal Blaster
+11369280	20	99-TNT's Nukerbomber
+11374556	29	Exp. Neutron Missile Launcher
+11379855	30	Cep. Arcsight Missile Launcher
+11385157	28	Cep. Tactical Fusion Warhead
+11390453	24	Cep. Tiamat Rocket Array
+11395740	22	Z-bomb Delivery System
+11401016	14	Cep. Smart ZDS
+11406280	16	Sigix Terminator
+11411567	29	Supercharged Sigix Terminator
+11416872	23	Containment Facilitator
+11422164	9	Detonator
+11427409	20	1B-0RG's Assimilator
+11432672	14	Dirty Datajack
+11437931	15	Splice Injector
+11443192	10	Chaos Jack
+11448443	11	Master Link
+11453696	8	Datajack
+11459059	13	Imp. Datajack
+11464432	13	Adv. Datajack
+11469805	15	Remote Datajack
+11475081	20	Imp. Remote Datajack
+11480375	20	Adv. Remote Datajack
+11485661	20	Exp. Remote Datajack
+11490967	20	Gui. Remote Datajack
+11496253	13	ME-RLN's Wand
+11501525	13	System Spiker
+11506898	18	CY-PHR's Mindspike
+11512308	18	Field Lobotomy Kit
+11517591	12	Mining Laser
+11522851	17	Mak. Laser Shovel
+11528121	21	LU-1G1's Laser Shovel
+11533399	13	Welding Torch
+11538661	13	Plasma Cutter
+11543905	18	Imp. Plasma Cutter
+11549167	18	Exp. Plasma Cutter
+11554421	8	CPS Tube
+11559679	9	Multitool
+11564981	6	Flamer
+11570215	12	Asb. F-torch
+11575461	11	Enh. Flamer
+11580737	13	Plasma Flamer
+11586042	12	Asb. P-torch
+11591288	8	Dynamite
+11596547	27	RU-N14's Throwing Claymores
+11601990	30	RU-N14's Throwing Claymores v3
+11607440	14	Warlord Statue
+11612705	17	V4-D3R's Forcegen
+11617957	19	Voltaic Drivehammer
+11623429	21	AD-0RF's Magmablaster
+11628689	33	IN-MT5's Pitchfork "Insurrection"
+11634058	14	Shield Trident
+11639304	11	Junk Cannon
+11644920	13	Hammerchucker
+11650173	11	Stasis Beam
+11655413	16	Stasis Projector
+11660663	21	Exp. Stasis Projector
+11665923	23	Molecular Deconstructor
+11698209	6	Hammer
+11703443	4	Mace
+11708673	5	Flail
+11713905	4	Maul
+11719135	9	Asb. Maul
+11724375	11	Hvy. Hammer
+11729639	9	Hvy. Mace
+11734883	10	Hvy. Flail
+11740129	10	Great Maul
+11745375	14	Powered Hammer
+11750629	11	Mak. Hammer
+11755909	10	Power Maul
+11761155	11	Asb. P-maul
+11766399	11	Impact Mace
+11771647	14	H3-MLN's Flail
+11776897	10	Shock Maul
+11782143	14	Sfc. Borg Fist
+11787402	14	Thunder Hammer
+11792656	9	Compactor
+11798039	13	Gravity Flail
+11803291	20	Sfc. Borg Gutpuncher
+11808562	15	CL-ANK's Mallet
+11813814	16	Cep. Blasthammer
+11819209	13	Core Stripper
+11824465	11	Mining Claw
+11830150	6	Katana
+11835396	10	Asb. Blade
+11840638	6	Scythe
+11845876	3	Axe
+11851108	9	Blade Saw
+11856784	10	Chainsword
+11862030	6	Ripper
+11867292	8	Mak. Axe
+11872566	10	Mak. Sword
+11877844	9	Great Axe
+11883088	10	Greatsword
+11888338	8	Ripteeth
+11893638	11	Power Sword
+11898886	12	Asb. P-sword
+11904132	4	Falx
+11909366	11	Carbide Saw
+11914614	10	Segregator
+11920018	9	Tearclaws
+11925320	22	Scimitar of Distortion
+11930595	15	Companion Sword
+11936346	13	Phasing Sabre
+11941630	12	Plasma Sword
+11946880	9	Ionic Axe
+11952155	14	Mni. Tearclaws
+11957467	15	Vmp. Broadsword
+11962892	14	Dual-blade Saw
+11968146	10	Vibroblade
+11973392	16	Molecular Scythe
+11978658	19	Centrium Greatsword
+11983926	16	Master Tearclaws
+11989242	15	Sfc. Borg Blade
+11994503	12	Longsword +1
+12000190	9	Nanosword
+12005434	16	Particle Cleaver
+12010692	14	Centrium Claws
+12015962	26	1C-UTU's Sword "Lootmaker"
+12021236	17	DM-GVY's Chainsaw
+12026492	27	Hvy. Scimitar of Distortion
+12031777	15	Vortex Shredder
+12037470	15	Exp. Terror Saw
+12042722	23	1C-UTU's Sword "Choppy"
+12047990	14	V4-D3R's Sabre
+12053258	20	Cep. Deflector Sword
+12058538	17	Quantum Companion
+12063858	22	Superquantum Companion
+12069188	13	Quantum Blade
+12069624	16	Sigix Broadsword
+12074878	5	Spear
+12080114	10	Mak. Spear
+12085376	21	CR-A16's Pointy Stick
+12090645	9	Hvy. Pick
+12095889	5	Lance
+12101125	13	Kinetic Spear
+12106377	11	Force Lance
+12111625	12	Plasma Lance
+12116875	16	Enh. Force Lance
+12122133	12	Vortex Lance
+12127379	24	CR-A16's Behemoth Slayer
+12132654	13	Exp. Jetlance
+12137902	13	Thermal Lance
+12143179	10	Blade Trap
+12148580	15	Segregator Trap
+12153986	14	Explosive Trap
+12159403	20	Heavy Explosive Trap
+12164833	16	Tiamat Bomb Trap
+12170258	16	Fusion Bomb Trap
+12175684	13	Hellfire Trap
+12181100	15	Armageddon Trap
+12186524	15	Dirty Bomb Trap
+12192000	8	EMP Trap
+12197407	16	Proton Bomb Trap
+12202833	15	Tesla Bomb Trap
+12208256	15	Gamma Bomb Trap
+12213679	13	Shrapnel Trap
+12219105	11	Vortex Trap
+12224515	13	Piercing Trap
+12229951	10	Shock Trap
+12235305	13	EM Surge Trap
+12240669	9	Fire Trap
+12246119	14	Heat Bomb Trap
+12251641	11	Stasis Trap
+12257002	21	Scrap Shield Fragment
+12262370	12	SUBCON Basin
+12267697	16	Signal Generator
+12273130	25	Self-destruct Interrupter
+12278569	10	DRS Beacon
+12283935	13	Sapper Charge
+12289405	15	Deploy-a-Sentry
+12294762	7	Botcube
+12300653	12	Lrg. Botcube
+12306576	22	PL-3XN's Ring of Power
+12311861	24	Disassembled Obliterator
+12317148	10	GAL Module
+12322474	21	6S-H0T's SS Cartridge
+12327795	12	Portable AFG
+12333157	13	UFD Drillbomb
+12338596	14	Zhirov Special
+12344040	15	SGEMP Prototype
+12349332	20	Terrabomb Derivative
+12354629	21	Sigix Containment Pod
+12359910	12	Sigix Corpse
+12365190	8	Meganuke
+12370609	15	Gamma Refractor
+13161169	12	)/HAVQRAGV--
+13381893	16	&/Snpgbel mbarf.

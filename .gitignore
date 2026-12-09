@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.log
+# game files must never be committed (patcher generates them locally)
+*.exe
+*.bin
+*.sav
+cogmind-ru-backup/
+orig/
+user/
+manual.txt
