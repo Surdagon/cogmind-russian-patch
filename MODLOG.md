@@ -437,3 +437,16 @@ Visible EN on user screenshot traced to sources and fixed:
   some part names/descriptions), alarm labels [ENERGY]/[MATTER] in
   Options (resource-name generated), PAGE 1/2 pagination, tabs (by
   necessity, see Phase 7), panel titles, boot intro, manual.
+
+## Phase 9 (GitHub release + exe patcher, 2026-12-10)
+- GitHub repo Surdagon/cogmind-russian-patch (public, MIT) published:
+  standalone patcher (patch.py + src/steps with COGMIND_DIR/BACKUP/WORK
+  env parameterization), sanitized MODLOG, screenshots in docs/images.
+  Patcher tested end-to-end from pristine game -> --check deterministic.
+- PyInstaller onefile exe built (build_exe.py; steps run via
+  --run-step self-reexec protocol, fresh interpreter per step).
+  Exe tested end-to-end (pristine -> patch -> --check OK -> launch OK).
+  Release v1.0.0 published via API with cogmind-russian-patch.exe
+  asset (28.7 MB). Repo description/topics set via API.
+- User saves/configs restored (hybrid: phase9 saves + phase8 cfgs,
+  byte-identical), fullscreen=1, fontSet 24/Smallcaps.

@@ -19,7 +19,7 @@ Requires Python 3.10+ and: pip install pillow pefile
 """
 import argparse, hashlib, os, pathlib, shutil, subprocess, sys
 
-REPO = pathlib.Path(__file__).resolve().parent
+REPO = pathlib.Path(getattr(sys, '_MEIPASS', pathlib.Path(__file__).resolve().parent))
 SRC = REPO / 'src'
 STEPS_DIR = SRC / 'steps'
 
@@ -203,7 +203,12 @@ def do_patch(game, force=False):
     env['PYTHONIOENCODING'] = 'utf-8'
     for s in STEPS:
         print(f'=== {s} ===', flush=True)
-        r = subprocess.run([sys.executable, str(STEPS_DIR / s)], env=env)
+        step_path = str(STEPS_DIR / s)
+        if getattr(sys, 'frozen', False):
+            cmd = [sys.executable, '--run-step', step_path]
+        else:
+            cmd = [sys.executable, str(pathlib.Path(__file__).resolve()), '--run-step', step_path]
+        r = subprocess.run(cmd, env=env)
         if r.returncode != 0:
             print(f'FAILED at {s}')
             print(f'Run: python patch.py --game "{game}" --restore  to undo.')
@@ -220,6 +225,14 @@ def do_patch(game, force=False):
 
 
 def main():
+    if '--run-step' in sys.argv:
+        import runpy
+        i = sys.argv.index('--run-step')
+        try:
+            runpy.run_path(sys.argv[i + 1], run_name='__main__')
+        except SystemExit as e:
+            return e.code if isinstance(e.code, int) else 0
+        return 0
     ap = argparse.ArgumentParser(description='Cogmind RU localization patcher')
     ap.add_argument('--game', help='path to Cogmind folder (auto-detected from Steam if omitted)')
     ap.add_argument('--restore', action='store_true', help='restore pristine files from backup')

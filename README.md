@@ -29,8 +29,15 @@
 
 ## Установка
 
-Требования: Windows, Python 3.10+, установленная игра Cogmind Beta 17.1
+Требования: Windows, установленная игра Cogmind Beta 17.1
 (билд 260906a, x86). Игру перед патчем нужно закрыть.
+
+**Вариант A — готовый exe (рекомендуется):** скачай
+[`cogmind-russian-patch.exe`](https://github.com/Surdagon/cogmind-russian-patch/releases/latest)
+со страницы Releases и запусти. Python не нужен: патчер сам найдёт игру
+в Steam. Если не нашёл — укажи путь: `--game "G:\SteamLibrary\steamapps\common\Cogmind"`.
+
+**Вариант B — из исходников:**
 
 ```powershell
 pip install -r requirements.txt
@@ -78,6 +85,12 @@ python patch.py --game "G:\SteamLibrary\steamapps\common\Cogmind" --restore
 
 Complete Russian localization for Cogmind Beta 17.1 (build 260906a) as an
 apply-to-your-own-copy patcher. No game files are included in this repo.
+
+**Option A — ready exe (recommended):** download
+[`cogmind-russian-patch.exe`](https://github.com/Surdagon/cogmind-russian-patch/releases/latest)
+from Releases and run it. No Python needed; it auto-detects your Steam install.
+
+**Option B — from source:**
 
 ```powershell
 pip install -r requirements.txt
