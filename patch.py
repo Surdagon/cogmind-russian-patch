@@ -24,7 +24,7 @@ SRC = REPO / 'src'
 STEPS_DIR = SRC / 'steps'
 
 PRISTINE_EXE_HASH = '6D24C525C12DE38F3FC21017B023F22EA6D3EC94E3B160D83EF0570327701666'
-PATCHED_EXE_HASH = 'D70253213A42ABB1A838FAA1BE2BA8B683AE5F710668188CC4AE58D0AB5C0C0D'
+PATCHED_EXE_HASH = 'AF1D57A3E1C43B90D22DDFE02AAC17CE868903DD8F65466615A39D2E7826F562'
 
 # backup filename (flat, in <game>/cogmind-ru-backup/originals/) -> path in game dir
 FILES = [
@@ -46,7 +46,7 @@ FILES = [
 ]
 
 EXPECTED_AFTER_PATCH = {
-    'COGMIND.exe': 'd70253213a42abb1a838faa1be2ba8b683ae5f710668188cc4ae58d0ab5c0c0d',
+    'COGMIND.exe': 'af1d57a3e1c43b90d22ddfe02aac17ce868903dd8f65466615a39d2e7826f562',
     'cogmind.x': 'e3a246e7c0b9cf1fb42b2e1a2541977139b938454c5c4314eec60819b0abfac0',
     'manual.txt': 'ad2724257c2b4a646eef875bc0233e70aa042dc639092784cda6923ff9b8df0f',
     'data/item.bin': 'e6fc24bc00256b38517ddd0cda937e7c88cfda2a8dc7fcea281109ee1f0123ee',
@@ -73,7 +73,7 @@ STEPS = [
     'patch_others.py', 'patch_descs.py', 'patch_messages.py',
     'patch_entitymodels.py', 'patch_effects.py', 'apply_probe33_misc.py',
     'apply_probe34_combatlog.py', 'restore_keys.py', 'apply_probe37_botverbs.py',
-    'patch_dialogue.py',
+    'apply_probe38_entitytips.py', 'patch_dialogue.py',
 ]
 
 
