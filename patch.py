@@ -24,7 +24,7 @@ SRC = REPO / 'src'
 STEPS_DIR = SRC / 'steps'
 
 PRISTINE_EXE_HASH = '6D24C525C12DE38F3FC21017B023F22EA6D3EC94E3B160D83EF0570327701666'
-PATCHED_EXE_HASH = '31D4BA973439100668A752603AC047367A3D9BDF9BC84E05B72F64E2C22D8F4C'
+PATCHED_EXE_HASH = '1474135813D140147B0A018C373C54C585807EA4D2BD199FF8CC0EBECF50C502'
 
 # backup filename (flat, in <game>/cogmind-ru-backup/originals/) -> path in game dir
 FILES = [
@@ -46,7 +46,7 @@ FILES = [
 ]
 
 EXPECTED_AFTER_PATCH = {
-    'COGMIND.exe': '31d4ba973439100668a752603ac047367a3d9bdf9bc84e05b72f64e2c22d8f4c',
+    'COGMIND.exe': '1474135813d140147b0a018c373c54c585807ea4d2bd199ff8cc0ebecf50c502',
     'cogmind.x': '524b072d17b0a3cd131958e5f93b43dff0f6beeb63100e641f8ef0ae717f614c',
     'manual.txt': 'ad2724257c2b4a646eef875bc0233e70aa042dc639092784cda6923ff9b8df0f',
     'data/item.bin': 'fb3ccd0f14865232d82cc700636a65b0c9431c38be3cec218236e352f3a9f4b5',
@@ -67,6 +67,7 @@ STEPS = [
     'apply_probe25_data.py', 'apply_probe26_help.py', 'apply_probe28_help2.py',
     'apply_probe29_tooltips.py', 'apply_probe30_effects.py', 'apply_probe31_traits.py',
     'apply_probe32_status.py',
+    'apply_probe35_statustips.py',
     'paint_all_fonts.py', 'patch_phase2.py', 'patch_entities.py',
     'patch_others.py', 'patch_descs.py', 'patch_messages.py',
     'patch_entitymodels.py', 'patch_effects.py', 'apply_probe33_misc.py',
