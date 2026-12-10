@@ -24,7 +24,7 @@ SRC = REPO / 'src'
 STEPS_DIR = SRC / 'steps'
 
 PRISTINE_EXE_HASH = '6D24C525C12DE38F3FC21017B023F22EA6D3EC94E3B160D83EF0570327701666'
-PATCHED_EXE_HASH = '26EC51D601FFC9B1866B1D9BB0907F88A0C420275AF77B542B5A66FB440973C9'
+PATCHED_EXE_HASH = 'D70253213A42ABB1A838FAA1BE2BA8B683AE5F710668188CC4AE58D0AB5C0C0D'
 
 # backup filename (flat, in <game>/cogmind-ru-backup/originals/) -> path in game dir
 FILES = [
@@ -46,11 +46,11 @@ FILES = [
 ]
 
 EXPECTED_AFTER_PATCH = {
-    'COGMIND.exe': '26ec51d601ffc9b1866b1d9bb0907f88a0c420275af77b542b5a66fb440973c9',
+    'COGMIND.exe': 'd70253213a42abb1a838faa1be2ba8b683ae5f710668188cc4ae58d0ab5c0c0d',
     'cogmind.x': '112548018448623fea6e0e9c48e10363ce1b0b690748fa1690726e7c33260e27',
     'manual.txt': 'ad2724257c2b4a646eef875bc0233e70aa042dc639092784cda6923ff9b8df0f',
     'data/item.bin': 'e6fc24bc00256b38517ddd0cda937e7c88cfda2a8dc7fcea281109ee1f0123ee',
-    'data/particles.bin': '8b72948c7ced8a0e566371cd1824dd244d02d4e7341fb1363ae9b104e3f37d8d',
+    'data/particles.bin': '9185b249084e5f29b842d4fe1423a1cbcb23d2dabd7b873ca0c5ef1d449e6be4',
     'data/entity.bin': 'cdbc81ecec4f52dd27581c18dcfee736c582abb7d02383b1adab6892fe614fb1',
     'data/dialogue1.bin': '74134e0740d367a64c035bdb538e0e1441529165cef6aec66a4f4fd2c3941b04',
     'data/dialogue2.bin': 'e70c64a39ff62525748c24395bf7708bf29b9a909e0d635fee39ba75f0755864',
@@ -68,10 +68,12 @@ STEPS = [
     'apply_probe29_tooltips.py', 'apply_probe30_effects.py', 'apply_probe31_traits.py',
     'apply_probe32_status.py',
     'apply_probe35_statustips.py',
+    'apply_probe36_alerts.py',
     'paint_all_fonts.py', 'patch_phase2.py', 'patch_entities.py',
     'patch_others.py', 'patch_descs.py', 'patch_messages.py',
     'patch_entitymodels.py', 'patch_effects.py', 'apply_probe33_misc.py',
-    'apply_probe34_combatlog.py', 'restore_keys.py', 'patch_dialogue.py',
+    'apply_probe34_combatlog.py', 'restore_keys.py', 'apply_probe37_botverbs.py',
+    'patch_dialogue.py',
 ]
 
 
