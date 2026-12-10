@@ -47,7 +47,7 @@ FILES = [
 
 EXPECTED_AFTER_PATCH = {
     'COGMIND.exe': '31d4ba973439100668a752603ac047367a3d9bdf9bc84e05b72f64e2c22d8f4c',
-    'cogmind.x': '77007fde2fe87ec58dc7172c264be5a7fec5d1370aad809ba665ae583bd45101',
+    'cogmind.x': '524b072d17b0a3cd131958e5f93b43dff0f6beeb63100e641f8ef0ae717f614c',
     'manual.txt': 'ad2724257c2b4a646eef875bc0233e70aa042dc639092784cda6923ff9b8df0f',
     'data/item.bin': 'fb3ccd0f14865232d82cc700636a65b0c9431c38be3cec218236e352f3a9f4b5',
     'data/particles.bin': '4e55f4c4634982448b1f0adf1a997220af156f88639c73b0078cea73680625fb',

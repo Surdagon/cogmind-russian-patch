@@ -33,14 +33,14 @@ CRAFT = {
 'П': ['#####', '#...#', '#...#', '#...#', '#...#', '#...#', '#...#'],
 'Ф': ['.###.', '#...#', '#.#.#', '.###.', '#.#.#', '#...#', '.###.'],
 'Ц': ['#...#', '#...#', '#...#', '#...#', '#...#', '#####', '..#..'],
-'Ч': ['#...#', '#...#', '#####', '....#', '....#', '....#', '....#'],
+'Ч': ['#...#', '##..#', '#####', '....#', '....#', '....#', '....#'],
 'Ш': ['#.#.#', '#.#.#', '#.#.#', '#.#.#', '#.#.#', '#.#.#', '#####'],
 'Щ': ['#.#.#', '#.#.#', '#.#.#', '#.#.#', '#.#.#', '##.##', '#.###'],
 'Ъ': ['#####', '....#', '.####', '....#', '....#', '.####', '..###'],
 'Ы': ['#...#', '#...#', '###.#', '#...#', '#...#', '###.#', '.##.#'],
 'Ь': ['....#', '....#', '.####', '#...#', '#...#', '.####', '..###'],
 'Э': ['.####', '#....', '.####', '....#', '....#', '.####', '#....'],
-'Ю': ['#...#', '#...#', '#####', '#.#.#', '#.#.#', '#.#.#', '#.#.#'],
+'Ю': ['#...#', '#...#', '#####', '#.#.#', '#####', '#...#', '#...#'],
 'Я': ['.####', '#...#', '.####', '..#.#', '.#..#', '.#..#', '#...#'],
 }
 
@@ -67,15 +67,20 @@ def add_dots(cell, rows):
             px[x, y] = (255, 255, 255, 255)
     return cell
 
-def small_variant(upper_cell):
-    """Uppercase cell -> lowercase cell: drop body row index2, sit at rows4..9."""
+# Letters whose identity sits in body row 2 (dropped by default for
+# lowercase): drop a duplicate stem/wall row instead so the small
+# variant stays legible.
+DROP_ROW = {'Ч': 4, 'Ю': 5}
+
+def small_variant(upper_cell, drop=2):
+    """Uppercase cell -> lowercase cell: drop one body row, sit at rows4..9."""
     out = Image.new('RGBA', (GW, GH), (0, 0, 0, 255))
     src = upper_cell.load()
     dst = out.load()
     body = []
     for y in range(7):
         body.append([src[x, BODY_TOP + y] for x in range(GW)])
-    body = body[:2] + body[3:]  # drop 3rd row -> 6 rows
+    body = body[:drop] + body[drop+1:]  # drop one row -> 6 rows
     for i, row in enumerate(body):
         for x in range(GW):
             dst[x, 4 + i] = row[x]
@@ -100,7 +105,7 @@ def build_glyphs(pristine_sheet):
         out[code] = cell
     for ch, code in zip(LOWER, LOWER_CODES):
         up = ch.upper()
-        cell = small_variant(upper_cells[up])
+        cell = small_variant(upper_cells[up], DROP_ROW.get(up, 2))
         if up in ('Ё', 'Й'):
             cell = add_dots(cell, rows=(2, 3))
         out[code] = cell
