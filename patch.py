@@ -50,7 +50,7 @@ EXPECTED_AFTER_PATCH = {
     'cogmind.x': 'e3a246e7c0b9cf1fb42b2e1a2541977139b938454c5c4314eec60819b0abfac0',
     'manual.txt': 'ad2724257c2b4a646eef875bc0233e70aa042dc639092784cda6923ff9b8df0f',
     'data/item.bin': 'e6fc24bc00256b38517ddd0cda937e7c88cfda2a8dc7fcea281109ee1f0123ee',
-    'data/particles.bin': '9185b249084e5f29b842d4fe1423a1cbcb23d2dabd7b873ca0c5ef1d449e6be4',
+    'data/particles.bin': 'fa831524f914fb9bcd84a0666e5484ab817b24f9f93ab5ed5fd68f62826581fe',
     'data/entity.bin': 'cdbc81ecec4f52dd27581c18dcfee736c582abb7d02383b1adab6892fe614fb1',
     'data/dialogue1.bin': '74134e0740d367a64c035bdb538e0e1441529165cef6aec66a4f4fd2c3941b04',
     'data/dialogue2.bin': 'e70c64a39ff62525748c24395bf7708bf29b9a909e0d635fee39ba75f0755864',
@@ -75,7 +75,7 @@ STEPS = [
     'apply_probe34_combatlog.py', 'restore_keys.py', 'apply_probe37_botverbs.py',
     'apply_probe38_entitytips.py', 'apply_probe39_hacking.py',
     'apply_probe40_hackpanel.py', 'apply_probe41_machinenames.py',
-    'apply_probe42_hackleft.py',
+    'apply_probe42_hackleft.py', 'apply_probe43_garrison.py',
     'patch_dialogue.py',
 ]
 
