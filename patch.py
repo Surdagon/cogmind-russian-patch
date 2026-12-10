@@ -49,9 +49,9 @@ EXPECTED_AFTER_PATCH = {
     'COGMIND.exe': '26ec51d601ffc9b1866b1d9bb0907f88a0c420275af77b542b5a66fb440973c9',
     'cogmind.x': '112548018448623fea6e0e9c48e10363ce1b0b690748fa1690726e7c33260e27',
     'manual.txt': 'ad2724257c2b4a646eef875bc0233e70aa042dc639092784cda6923ff9b8df0f',
-    'data/item.bin': 'fb3ccd0f14865232d82cc700636a65b0c9431c38be3cec218236e352f3a9f4b5',
-    'data/particles.bin': '4e55f4c4634982448b1f0adf1a997220af156f88639c73b0078cea73680625fb',
-    'data/entity.bin': '665b2a67d89d8caa13bd301de22803942a9a0d2df7b7226a3d15445240fc4133',
+    'data/item.bin': 'e6fc24bc00256b38517ddd0cda937e7c88cfda2a8dc7fcea281109ee1f0123ee',
+    'data/particles.bin': '8b72948c7ced8a0e566371cd1824dd244d02d4e7341fb1363ae9b104e3f37d8d',
+    'data/entity.bin': 'cdbc81ecec4f52dd27581c18dcfee736c582abb7d02383b1adab6892fe614fb1',
     'data/dialogue1.bin': '74134e0740d367a64c035bdb538e0e1441529165cef6aec66a4f4fd2c3941b04',
     'data/dialogue2.bin': 'e70c64a39ff62525748c24395bf7708bf29b9a909e0d635fee39ba75f0755864',
     'data/dialogue3.bin': '95da0656d0bcf06499b4985aafedfbdd975cc90d1bae729eac9c8ae6f6d86f0d',
@@ -71,7 +71,7 @@ STEPS = [
     'paint_all_fonts.py', 'patch_phase2.py', 'patch_entities.py',
     'patch_others.py', 'patch_descs.py', 'patch_messages.py',
     'patch_entitymodels.py', 'patch_effects.py', 'apply_probe33_misc.py',
-    'apply_probe34_combatlog.py', 'patch_dialogue.py',
+    'apply_probe34_combatlog.py', 'restore_keys.py', 'patch_dialogue.py',
 ]
 
 
