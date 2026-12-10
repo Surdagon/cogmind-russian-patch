@@ -1,6 +1,12 @@
 """Probe19: wide-map RU range via code-cave hook on builder call #5.
 Cave placed in loadCharmap error branch (0x42ECC3, taken only on font-load
-failure). Cave: original call + call builder(idx,192,255,0,6) + jmp back.
+failure). Cave: original call + builder(idx,192,255,0,6) + builder(idx,183,184,23,5)
++ jmp back. The 183-184 range (lowercase ю/я, cell==code via row5 col23
+in the 32-col sheet) was missing from the original 192-255 mapping:
+those glyphs were invisible in wide-builder UI text (STATUS tooltips)
+and dialog rendering referencing them could crash. A single 183-255
+range (73 codes) was tried first and crashed at BS::initialize, so
+two calls are used (64 + 2 codes).
 Plus movzx HUD patches, RU text sheet, pristine config.
 """
 import os, pathlib, zipfile, io, hashlib, shutil, sys
@@ -54,7 +60,13 @@ cave += b'\x6a\x06' + b'\x6a\x00'                                   # push 6 (ro
 cave += b'\x68\xff\x00\x00\x00' + b'\x68\xc0\x00\x00\x00'           # push 255, push 192
 cave += b'\x50'                                                     # push eax (idx)
 cave += bytes([0x8B, 0x8D, 0x5C, 0xFB, 0xFF, 0xFF])                  # mov ecx,[ebp-0x4A4]
-cave += b'\xe8' + rel32(CAVE_VA + len(cave) + 5, BUILDER)          # RU call
+cave += b'\xe8' + rel32(CAVE_VA + len(cave) + 5, BUILDER)          # RU call 192-255
+cave += bytes([0x8B, 0x85, 0xA8, 0xFC, 0xFF, 0xFF])                  # mov eax,[ebp-0x358]
+cave += b'\x6a\x05' + b'\x6a\x17'                                   # push 5 (row), push 23 (col)
+cave += b'\x68\xb8\x00\x00\x00' + b'\x68\xb7\x00\x00\x00'           # push 184, push 183
+cave += b'\x50'                                                     # push eax (idx)
+cave += bytes([0x8B, 0x8D, 0x5C, 0xFB, 0xFF, 0xFF])                  # mov ecx,[ebp-0x4A4]
+cave += b'\xe8' + rel32(CAVE_VA + len(cave) + 5, BUILDER)          # RU call 183-184
 cave += b'\xe9' + rel32(CAVE_VA + len(cave) + 5, HOOK_SITE + 5)    # jmp back
 print(f'cave {len(cave)} bytes at {CAVE_VA:#x}: {cave.hex(" ")}')
 coff = va2off(CAVE_VA)
@@ -75,7 +87,7 @@ for code, cell in G.build_glyphs(im).items():
     c, r = code % G.COLS, code // G.COLS
     im.paste(cell, (c * G.GW, r * G.GH))
 buf = io.BytesIO(); im.save(buf, format='PNG')
-out_x = WORK / 'cogmind_probe19.x'
+out_x = LAB / 'cogmind_probe19.x'
 with zipfile.ZipFile(out_x, 'w', zipfile.ZIP_DEFLATED) as zout:
     for item in zin.infolist():
         zi = zipfile.ZipInfo(filename=item.filename, date_time=item.date_time)

@@ -11,11 +11,11 @@ BACKUP = pathlib.Path(os.environ['COGMIND_BACKUP'])
 WORK = pathlib.Path(os.environ['COGMIND_WORK'])
 LAB = SRC
 EXE = GAME / 'COGMIND.exe'
-PROBE19_HASH = '24ECABFD69D63CB04B8FFE1AB0A3075B14965930171DEC5BAC7EAD96DDC061D9'
+PROBE19_HASH = 'E43AC1183F18A57B8B29DD92C07D7BF768B4E426AC4D41E49D70B6C3F965E69D'
 
 cur = EXE.read_bytes()
 assert hashlib.sha256(cur).hexdigest().upper() == PROBE19_HASH, 'exe not probe19!'
-shutil_backup = WORK / 'COGMIND_probe19.exe'
+shutil_backup = LAB / 'COGMIND_probe19.exe'
 if not shutil_backup.exists():
     shutil_backup.write_bytes(cur)
     print('backed up probe19 exe')
