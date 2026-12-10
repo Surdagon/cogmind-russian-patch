@@ -24,7 +24,7 @@ SRC = REPO / 'src'
 STEPS_DIR = SRC / 'steps'
 
 PRISTINE_EXE_HASH = '6D24C525C12DE38F3FC21017B023F22EA6D3EC94E3B160D83EF0570327701666'
-PATCHED_EXE_HASH = 'AE702DFF4F02FA0D528B565FE1B1A8671EA41D3169CCBDF1FD69808E688B3735'
+PATCHED_EXE_HASH = 'FA59395B41A374E7AA4209AE01F10FE04D2950CDB0B0603FC8CA406BDCCA8061'
 
 # backup filename (flat, in <game>/cogmind-ru-backup/originals/) -> path in game dir
 FILES = [
@@ -46,7 +46,7 @@ FILES = [
 ]
 
 EXPECTED_AFTER_PATCH = {
-    'COGMIND.exe': 'ae702dff4f02fa0d528b565fe1b1a8671ea41d3169ccbdf1fd69808e688b3735',
+    'COGMIND.exe': 'fa59395b41a374e7aa4209ae01f10fe04d2950cdb0b0603fc8ca406bdcca8061',
     'cogmind.x': 'e3a246e7c0b9cf1fb42b2e1a2541977139b938454c5c4314eec60819b0abfac0',
     'manual.txt': 'ad2724257c2b4a646eef875bc0233e70aa042dc639092784cda6923ff9b8df0f',
     'data/item.bin': 'e6fc24bc00256b38517ddd0cda937e7c88cfda2a8dc7fcea281109ee1f0123ee',
@@ -75,6 +75,7 @@ STEPS = [
     'apply_probe34_combatlog.py', 'restore_keys.py', 'apply_probe37_botverbs.py',
     'apply_probe38_entitytips.py', 'apply_probe39_hacking.py',
     'apply_probe40_hackpanel.py', 'apply_probe41_machinenames.py',
+    'apply_probe42_hackleft.py',
     'patch_dialogue.py',
 ]
 
